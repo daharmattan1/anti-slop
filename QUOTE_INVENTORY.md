@@ -3,22 +3,19 @@
 Regenerated mechanically by `_tools/quote_inventory.py`. Every flagged run is
 deep-checked to confirm it is original prose, not a verbatim third-party passage.
 
-Flagged runs (mechanical ≥40-word verbatim): 14 — **all original repo prose, zero in-copyright**.
-Every long run is a skill description, a guide blockquote, the sample-corpus disclaimer, the scrubbed
-real-hand-edit excerpt (from the author's own already-published essay), or an original
-sentence-rhythm demonstration. None reproduces a third-party book, article, or advertisement. Deep-
-check verdict: 0 verbatim in-copyright passages ship. Re-run `quote_inventory.py` after any change.
+Flagged runs (40 words or more): 21. All are the author's own writing or were written for this repo.
+None reproduces a third-party book, article or advertisement. Runs that appear both as a blockquote and
+as an inline quote are counted twice by the script.
 
 | File | Kind | Words | What it is |
 |------|------|-------|-----------|
-| guide/01-slop-taxonomy.md | blockquote | 87 | own "superficial competence" meta-question block |
-| skills/voice-judge/SKILL.md | blockquote | 81 | own empty-corpus message |
-| skills/{voice-corpus,deslop,compress}/SKILL.md | description | 71-79 | own skill descriptions |
-| examples/sample-corpus/voice-corpus.md | blockquote | 76 | own synthetic-author disclaimer |
-| examples/real-hand-edit.md | blockquote | 64-65 | author's own (published, scrubbed) essay excerpt |
-| guide/03-stance-vs-cadence.md | blockquote | 41-64 | own worked demo sentences |
-| guide/principles/sentence-rhythm.md | blockquote | 54-61 | own original rhythm demonstrations |
-| README.md | blockquote | 44 | own above-fold "after" example |
+| examples/real-edits.md | blockquote and inline | 42-65 | the author's own newsletter, blog and draft passages, before and after his edits |
+| README.md | blockquote and inline | 42 | one of the same newsletter edits |
+| examples/before-after.md | blockquote | 46 | invented office notice, shown twice because the right edit is no edit |
+| guide/00-start-here.md | blockquote | 57 | invented draft |
+| guide/03-stance-vs-cadence.md | blockquote | 41-64 | worked demonstration sentences |
+| guide/principles/sentence-rhythm.md | blockquote | 54-61 | original rhythm demonstrations |
+| skills/*/SKILL.md (all five) | description | 53-60 | the skills' own descriptions |
 
 ## Fair-use paraphrase log (attributed, NON-verbatim)
 
@@ -37,11 +34,11 @@ attributed critical commentary on ideas/methods (fair use), not redistribution o
 | copywriting-methodology | Hopkins (reader self-interest) | Attributed short paraphrase, flagged inline |
 | sentence-rhythm + masters | Provost (rhythm passage) | Provost's famous passage deliberately NOT reproduced; a fresh original demonstration written; idea attributed by name |
 
-Batch A docs (`00-start-here`, `content-principles`, `productive-tensions`): no third-party quotes
-retained; all example strings are original invented illustrations.
+`00-start-here`, `content-principles` and `productive-tensions` hold no third-party quotes. Their examples
+are invented unless marked as real.
 
 ## How to re-verify
 
 ```bash
-python _tools/quote_inventory.py staging --threshold 40
+python _tools/quote_inventory.py . --threshold 40
 ```

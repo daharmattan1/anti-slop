@@ -1,832 +1,374 @@
 ---
 title: The Slop Taxonomy
-description: A working catalog of the AI writing patterns that erode credibility — banned phrases, structural tells, voice violations, content sins, outbound and conversion failures, and composition tropes — with before/after fixes.
+description: The patterns that make writing read as machine-made, ordered by how much they cost the reader, with what to do about each one and when to leave it alone.
 type: reference
 ---
 
 # The Slop Taxonomy
 
-A working catalog of the writing patterns that mark text as machine-made and erode a reader's trust. It covers every content type: articles, emails, social posts, outbound sequences, conversion copy, and internal documents.
+This is the long version of the [pattern list](../skills/deslop/references/patterns.md) in `deslop`. Each entry says how a pattern reads, what it costs the person reading, what to do about it, and when to leave it alone. It covers articles, emails, posts, outbound, landing pages and internal documents.
 
-Each pattern comes with a tolerance (how many instances are acceptable), a detection method, and a fix. Most fixes include a before/after pair. The "before" cells deliberately contain slop — that is the point. They show you the pattern so you can recognize it in your own draft.
+The order is the one `deslop` works in. The faults that do the most damage come first. They are also the hardest to see, because every sentence involved is clean. The stock phrases most people hunt for are in section 7.
 
-Run this on any piece before you publish. A full pass takes roughly eight to ten minutes per 2,000 words. Outbound and conversion copy get the additional checks in Sections 5 through 7.
+Treat a match as a question. What would the reader lose if this line were said plainly, or weren't there? If the answer is nothing, change it. If the answer is the meaning, leave it. The same phrase can be filler in one paragraph and exact in the next, so no entry comes with a number of times you're allowed.
 
-**Scope note:** slop applies to all content, not just articles. Emails, chat messages, social posts, and internal documents ("workslop") are equally susceptible. Short-form is especially prone to the Category 1 patterns, because the ratio of filler to substance is higher when there are fewer words to hide in.
-
----
-
-## The Meta-Question (Ask This First)
-
-> **Does this content exhibit superficial competence?**
->
-> Superficial competence means the writing sounds authoritative but says nothing specific. It has the *shape* of insight without the substance. If the answer is yes, individual pattern fixes will not save it. The piece needs rewriting, not editing.
->
-> Three diagnostic properties (Kommers et al., 2026): Does it read as if produced with **asymmetric effort** — easy to generate, hard to verify? Could it be **mass-produced** with a different topic swapped in? Does it pass a quick skim but fail close reading?
-
-If you answer yes to the meta-question, stop checking patterns and rewrite from scratch. Pattern-level fixes on a superficially competent piece only produce polished slop.
-
-**Treat this as an answered gate, not a vibe.** Do not skim it as preamble. Answer each property in writing, with one line of evidence. And if the prose is yours — you drafted it — you are the worst judge of whether it says something. Route the answer to a fresh reviewer (a second pass with clean context, or a reader who has not seen the draft), rather than certifying it yourself.
-
-Add a fourth property for anything a reader will see, especially after several revision rounds: **is it verbose or repetitive** — the same word or idea hammered, paired and listy phrasing, stacked abstractions? A yes there routes to a compression pass. Verbosity is the one defect that *grows* with iteration, and no lexical check fires on "too much." A draft can pass every banned-word scan and still be bloated past the point of saying anything, because the bloat is made of clean sentences.
+The examples are invented unless an entry says otherwise. Where a fix needs a fact the original didn't have, you'll find a question in its place.
 
 ---
 
-## Category 1: Banned Phrases
+## Start with the whole piece
 
-**Tolerance:** Zero instances. **Detection:** Automated search-and-replace. **Time:** 2-3 minutes.
+Some drafts have the shape of insight and nothing in them. Three questions, adapted from [Kommers et al. (2026)](https://arxiv.org/abs/2601.06060), help you spot one:
 
-These are literal strings. If they appear, delete or rewrite on the spot.
+- Was it easy to generate, and is it hard to check?
+- Could you swap in another topic and keep most of the sentences?
+- Does it hold up on a skim and come apart on a close read?
 
-### 1.1 Filler Openers
+If that's your draft, fixing lines will give you polished filler. Say the point in one plain sentence, then build the shortest version that carries it. If you can't say the point, the draft is missing material, and somebody has to go and get it. If you wrote the draft yourself, ask a reader who hasn't seen it, because you'll hear what you meant to say.
 
-Remove on sight:
+After several rounds of revision, check for bloat too. Each round tends to add a clean sentence here and there, and no word list flags "too much". [`compress`](../skills/compress/SKILL.md) is for that.
 
-- "It's worth noting that..."
-- "This represents..."
-- "What this means is..."
-- "In today's landscape..."
-- "However, it's important to recognize that..."
-- "The implications extend beyond..."
-- "Organizations are responding by..."
-- "The message is clear:"
-- "Here's the critical distinction:"
-- "As we all know..."
-- "In essence..."
-- "At the end of the day..."
-- "When it comes to..."
-- "In terms of..."
-- "It's important to understand that..."
-
-**Fix:** Delete the opener. Start with substance. "It's worth noting that revenue dropped 15%" becomes "Revenue dropped 15%."
-
-### 1.2 Abstract Framing Words
-
-Never use these conceptual labels:
-
-- "Paradox" / "Collision" / "Tension" / "Dichotomy"
-- "Validates" / "Represents" / "Demonstrates"
-
-**Fix:** Replace with cause and effect. Show the shift; do not label it. "There are more X, Y can act on them faster, so we need to respond by Z."
-
-### 1.3 Generic Enthusiasm
-
-Never use these buzzwords:
-
-- "Revolutionary" / "Game-changing" / "Transformative"
-- "Cutting-edge" / "Best-in-class" / "Industry-leading"
-- "World-class" / "Unprecedented" / "Groundbreaking"
-
-**Fix:** Replace enthusiasm with a specific claim. "Game-changing analytics platform" becomes "Identifies at-risk deals 14 days before they go dark."
-
-### 1.4 Formal Transitions
-
-Never use:
-
-- "Furthermore" / "Moreover" / "Subsequently"
-- "Additionally" / "Consequently"
-- "In addition..."
-
-**Fix:** Use "Also," "And," "So," "Then," or just start the next sentence. If the connection is not clear without a formal transition, fix the logic instead of labeling it.
-
-### 1.5 Magic Adverbs
-
-Cut these immediately:
-
-- "quietly" / "deeply" / "fundamentally"
-- "increasingly" / "remarkably" / "simply" / "arguably"
-
-**Fix:** Cut the adverb. If the verb needs help, pick a better verb. "Quietly reshaping" — if something is reshaping, say how. If it is not, cut the claim.
-
-### 1.6 Avoidance Verbs (the "Serves As" Dodge)
-
-Never use:
-
-- "serves as" / "acts as" / "functions as"
-- "stands as" / "marks a" / "represents a"
-
-**Fix:** Use the direct verb. "X serves as a catalyst" becomes "X accelerates." "This serves as a reminder" becomes "This is a reminder," or just state the reminder.
-
-### 1.7 Vague Attributions
-
-Never use without specifics:
-
-- "experts say" / "research shows" / "studies suggest"
-- "many believe" / "industry reports indicate"
-- "industry leaders believe"
-
-**Fix:** Name the expert. Cite the study. Link the report. Or cut the claim. "Studies show content quality matters" becomes "A 2025 study of 1,250 firms found only 5% achieve AI value at scale."
-
-### 1.8 Superficial -ing Analyses
-
-Never use:
-
-- "reshaping" / "reimagining" / "redefining"
-- "revolutionizing" / "highlighting its importance" / "reflecting broader trends"
-
-**Fix:** Describe what actually changed. "Reshaping" — what shape was it before, what shape is it now?
+A notice, a how-to or a reference page can be flat because flat is right for the job.
 
 ---
 
-## Category 2: Structural Patterns
+## 1. Invented logic
 
-**Tolerance:** Count-based limits. **Detection:** Visual scan of document shape. **Time:** 3-4 minutes.
+### The unearned "because"
 
-Read looking at shape, not content. Are the bullet points all in groups of three? Do sections end with platitudes? Are em-dashes everywhere?
+**How it reads.** Two facts, both true, joined by a "because", a "so" or a "which means" that nobody established. "The team moved to a four-day week in March. Support tickets fell in April, because rested people make fewer mistakes." It sounds like the most insightful line in the paragraph, which is how it gets through editing.
 
-### 2.0 The Combined Dramatic-Pause Budget (read this first)
+**What it costs.** The reader leaves with a cause nobody checked, and may act on it.
 
-**Budget:** em-dashes, colon-sentences, and dramatic fragments share **one** budget — collectively about one per 150 words. For a 2,400-word piece, that is roughly sixteen dramatic pauses of all three kinds combined.
+**What to do.** Take the joining words out and read what's left. If the facts no longer lead to the conclusion, the joining words were making the argument. Give the facts separately: "The team moved to a four-day week in March. Support tickets fell in April." If the draft shows the cause is the writer's own reading, mark it as that. Watch for agreement that only looks like proof, too. Five reports drawing on the same survey are one source.
 
-This rule exists because the three tells were once budgeted *separately*, and that separation was gameable. A draft that overran the em-dash cap could be "fixed" by converting em-dashes to colons: the em-dash count drops, the colon count rises inside its own allowance, and the dramatic-pause rhythm is completely unchanged. The reader still hears the same throat-clear-then-deliver beat. Only the punctuation changed.
+**Leave it when** the source shows the link, or the link is how the thing works: "The form was rejected because the signature was missing."
 
-So the three draw from one shared pool. Converting an em-dash to a colon does not reduce the count. Converting either to a dramatic fragment does not reduce the count. They are the same move wearing three costumes.
+### The symmetry the material didn't have
 
-**How to actually reduce the count:** remove the pause, do not relocate it. Restructure into ordinary connected prose — conjunctions, subordinate clauses, two plain sentences with no theatrical beat between them. If the pause is load-bearing, keep it and spend one unit of the budget. If it is there for drama, cut it. That is a real reduction.
+**How it reads.** Three examples, and the third is thinner than the others. A drawback for every benefit, so the columns match. "The new process saves time, reduces errors and improves morale," from notes that mention time and errors.
 
-A piece can pass the individual caps below and still blow this combined budget. The combined budget is the binding constraint; the per-tell caps are floors within it.
+**What it costs.** A reader who knows the subject spots the filler item, and then wonders about the other two.
 
-**Register note (personal essay):** this budget is tuned for the default register — newsletter, long-form, and client or conversion copy — and stays strict there. In a personal-essay register, bare *emphasis* fragments can be an established authorial signature rather than drama. Where that is genuinely true of a writer's voice, exclude the fragment sub-count from this pool while keeping em-dashes and colon-sentences strict against the same budget. Do not relax this for newsletter, long-form, or any client-facing copy — those keep the full combined budget, fragments included. When in doubt, trust the author's real voice over the raw number, but only after confirming the fragments carry emphasis and not manufactured weight.
+**What to do.** Ask what each item rests on. Drop the one that's there for balance and let the list be two, or lopsided: "The new process saves time and reduces errors."
 
-### 2.1 Em-Dash Saturation
+**Leave it when** there really are three.
 
-**Max:** 1-2 per article, and counts against the §2.0 combined budget.
+### Known and guessed in one voice
 
-AI uses em-dashes at three to five times the rate of human writers. It is the single most recognizable tell.
+**How it reads.** What was checked, what was worked out and what the model filled in, all stated equally flatly.
 
-| AI Pattern | Human Alternative |
-|------------|-------------------|
-| "AI tools—including X and Y—generate issues" | "AI tools like X and Y generate issues" |
-| "The attack surface—already massive—continues" | "The already massive attack surface continues" |
+**What it costs.** When one of them turns out wrong, the reader can't tell which others to doubt.
 
-**Alternatives:** "whether via," "including," "from X to Y," parentheses, or two sentences. Converting an em-dash to a colon is not an alternative — it keeps the same pause and still spends a budget unit.
+**What to do.** For each claim, ask where it came from and whether the sentence is as sure as the source. Put the doubt next to the claim it belongs to, in the verb or in a short clause. A real one: an AI draft of my newsletter said "Vercel runs 96% of marketing and 93% of support on AI agents." I changed "runs" to "claims to run", because the number is the company describing itself. The same draft stated an early trend as settled, and I put in "Early returns (and it is early) suggest there's work to be done."
 
-### 2.2 Colon-Sentence Construction
+**Leave it when** the thing is established. Hedging a settled fact misleads people too. An obvious opinion doesn't need a label.
 
-**Max:** 2-3 per article, and counts against the §2.0 combined budget.
+### The number from nowhere
 
-| AI Pattern | Human Alternative |
-|------------|-------------------|
-| "The result: Generic solutions don't fit." | "Generic solutions don't fit." |
-| "Here's the key insight: Purpose-built tools win." | "Purpose-built tools win." |
+**How it reads.** "Companies see a 47% improvement." No source, no date, nothing about who was counted. The academic version is a citation to a paper that doesn't exist.
 
-**Fix:** State the fact directly without preamble. Break into two sentences. Use a conjunction. Do not "fix" an em-dash overrun by converting it here — see §2.0.
+**What it costs.** The precision is what persuades, and there's nothing behind it. If a reader checks, you lose them for the rest of the page.
 
-### 2.3 Colon Lists Must Become Bullets
+**What to do.** Find the source or take the claim out. "Companies see significant improvement" is the same unsupported claim with the evidence problem hidden. Open every paper before you cite it.
 
-When "For example:" or "Consider:" is followed by three or more parallel items, use actual bullet points, not an inline list.
+**Leave it when** the source and the conditions are there, or it's plainly marked as an example.
 
-```markdown
-BAD:  For example: First item. Second item. Third item.
-GOOD: For example:
-      - First item
-      - Second item
-      - Third item
-```
+### Nobody in particular
 
-### 2.4 Tricolon Abuse
+**How it reads.** "Studies show." "Experts agree." "It has been demonstrated that." "Industry leaders believe."
 
-**Max:** 2 tricolons per piece.
+**What it costs.** The reader is asked to defer to somebody and isn't told who.
 
-Everything comes in groups of three: "Speed, quality, and reliability." When everything is a tricolon, nothing has emphasis. The rhythm becomes monotonous. Readers sense the pattern even when they cannot name it.
+**What to do.** Name the source if you have it. If it's your own view, say it as yours. Otherwise cut it. "Studies show onboarding affects retention" needs one question answered: which study?
 
-**Fix:** Vary the groupings. Use two items, four items, or one. Save tricolons for moments where three is genuinely right, and make the third item surprising rather than predictable.
+**Leave it when** the next line names them, or it's background nobody would dispute.
 
-### 2.5 Aphorism Endings
+---
 
-**Max:** 0 per piece.
+## 2. Nobody decided anything
 
-Sections close with fortune-cookie statements: "After all, the best content is content that connects," or "In the end, quality speaks for itself." These are vacuous — the reader believed them before reading.
+### It could be about anything
 
-**Fix:** End sections with your most specific point, not your most general one. End with earned insight, not platitude.
+**How it reads.** "Success depends on aligning the right people, processes and tools." Swap the nouns and it works for a hospital or a bakery. Nobody could disagree with it.
 
-*Distinct from Signposted Conclusions (4.4), which cover "Despite..." and "In conclusion..." wrap-up language. Aphorism endings are vacuous wisdom, not summaries.*
+**What it costs.** The reader finishes with nothing to use and nothing to argue with.
 
-### 2.6 False Drama Constructions
+**What to do.** Look for the claim the draft is circling. It's often in an aside, or halfway down a paragraph that opened on something safer. Bring it forward. If it isn't there, ask the writer what they decided and what they turned down. Don't hand them an opinion of yours. The [stance essay](03-stance-vs-cadence.md) works through an example.
 
-**Max:** 0-1 per article.
+**Leave it when** the piece has no business taking a position. Instructions don't need one.
 
-- "This isn't X—it's Y" (for example, "This isn't failure—it's strategic clarity")
-- "But here's the critical difference:"
-- "The question is no longer X? It's Y?"
+### Both at once
 
-**Fix:** Direct statements, without negation or rhetorical setup.
+**How it reads.** "It's both a challenge and an opportunity." "At once simple and powerful." "From strategy to execution, from startups to enterprises," where the ends aren't on any scale.
 
-### 2.7 Artificial Revelation Phrases
+**What it costs.** It sounds complete, so the reader may not notice that a choice was skipped.
 
-**Max:** 0 per article.
+**What to do.** Say which one matters more to this reader, if the draft supports it, or show how the two pull against each other. Cut a "from X to Y" that only means "lots of things".
 
-- "The pattern is clear:"
-- "This is where X [verb]s"
-- "What does X look like in practice?"
+**Leave it when** both are true and the piece shows how, or the range is a range: "from eight to twelve weeks".
 
-**Fix:** State the pattern directly, without telegraphing it.
+### The news does the thinking
 
-### 2.8 Repetitive Emphasis Structures
+**How it reads.** A section opens on the strongest headline available, then adds a comment.
 
-**Max:** 0 per article.
+**What it costs.** The reader has probably seen the news. They came for what this writer makes of it, and they get it last.
 
-- "It means... It means... It means..." repetition
-- "This is the [term]:" label construction
-- "This is fundamentally different"
+**What to do.** If the draft contains the writer's explanation of why this is happening, open with that and bring the news in as evidence.
 
-**Fix:** A single clear statement, no repetition for emphasis.
+**Leave it when** the event is what the reader came for, as in a news brief.
 
-### 2.9 Colon + Punctuation Compounds
+---
 
-**Max:** 1-2 per article.
+## 3. Said twice
 
-- "X: Y—Z" (a colon immediately followed by an em-dash clause)
-- Multiple "X: [full sentence]" constructions in succession
+### One point, stretched
 
-**Fix:** Break into separate sentences, or use a different structure.
+**How it reads.** One observation, restated, then illustrated by an example that adds nothing, then followed by implications anybody could work out. In a newsletter it can turn up as a "contrarian take" that covers the main section again from the other side.
 
-### 2.10 Meta-Commentary Setup
+**What it costs.** The reader keeps waiting for the next idea, and starts skimming before it arrives.
 
-**Max:** 0 per article.
+**What to do.** Keep the plainest or most specific version and let the piece be short. If the contrarian section has a real objection in it, move that into the main section.
 
-- "Think about what this means"
-- "Here's what X looks like:"
+**Leave it when** the second pass shows how the thing works, or someone will be starting in the middle.
 
-**Fix:** Show it directly. Do not tell the reader to think.
+### The recap
 
-### 2.11 "Not X. Not Y. Just Z." Escalation
+**How it reads.** "In summary, we've explored how the process works, discussed the benefits and outlined the steps." "In conclusion." "Despite its challenges, X remains."
 
-**Max:** 0 per article.
+**What it costs.** The reader does the last paragraph again.
 
-Three-part negation building to a dramatic reveal: "Not faster. Not cheaper. Just better."
+**What to do.** Delete it and see whether anything is missing. It can also pass itself off as a transition. In an issue of my newsletter, an AI draft closed the first section with a paragraph starting "So that's the spine of this issue," which went back over the three things the section had just said. I replaced it with "More below."
 
-**Fix:** State Z directly. The runway adds nothing the reader did not already expect.
+**Leave it when** it's a summary at the top of a long report, or people will arrive in the middle.
 
-### 2.12 Monotonous Sentence Length
+### The same number, the same image
 
-**Max:** No runs of 3+ similar-length sentences.
+**How it reads.** One strong figure appears three times in slightly different framing, as if it were three pieces of evidence. A metaphor comes back for its fourth outing. One point gets three historical comparisons: the printing press, then the railway, then electricity.
 
-AI often generates sentences of uniform length, which creates a droning effect that disengages readers.
+**What it costs.** By the second time, the reader suspects it's all you have.
 
-**Example (bad):**
+**What to do.** Use the number once, with its source, where it does the most work. After that, refer to the finding in plain words or leave it alone. Turning a repeated number into a vivid image is still repeating it. For comparisons, keep the one whose parts match the thing you're explaining, and say how they match.
+
+**Leave it when** each section has to work alone, or the later mention does something new with the figure.
+
+---
+
+## 4. A shape where the facts should be
+
+### The quotable line
+
+**How it reads.** A paragraph lands on a sentence that names the idea in place of the particulars: "The real work was in the details." At the end of a section it goes vaguer still: "In the end, quality speaks for itself."
+
+**What it costs.** It sounds like the insight and stands where the insight should be.
+
+**What to do.** Put the particulars back, if the draft or the notes have them. In another issue of my newsletter, an AI draft ended a story on "the work most in need of a human is the work that arrives looking like it doesn't." My version said what was missing: "the hundred small calls about emphasis and structure and which capability claims were actually true enough to put in front of a customer." It came out longer. The whole edit is in [real edits](../examples/real-edits.md). If you don't have the particulars, say the plain version and ask the writer for them.
+
+**Leave it when** the particulars come right after it, or the writer would fight for it.
+
+### The contrast with a view nobody held
+
+**How it reads.** "This isn't a tool. It's a teammate." "Not faster. Not cheaper. Just better." "The question is no longer whether, it's when." The quieter form does the same thing with "rather than", "instead of" or "more than just": "a focus on judgment rather than output".
+
+**What it costs.** The reader is handed an opinion they never had so that it can be corrected. The second half then goes unexplained, because knocking something down feels like having explained something.
+
+**What to do.** Say the second half alone. If it holds, you're done. If it looks thin, as "It's a teammate" does, the contrast was covering for that, and the reader needs to know what the thing does. Changing "It's not X, it's Y" to "Y rather than X" leaves the fault where it was.
+
+**Leave it when** the reader could easily have believed the first half. "The deadline is the day we receive the form, not the day you post it" saves somebody a late application. Leave it, too, when the story has just shown both halves. The test is whether you can say who would have thought X, and what it would have cost them.
+
+### Threes for rhythm
+
+**How it reads.** "Speed, quality and reliability." Every list has three items and every section has three bullets.
+
+**What it costs.** The reader hears the beat and stops weighing the words. Often two of the three mean the same thing.
+
+**What to do.** Keep the ones that are true and different.
+
+**Leave it when** there are three.
+
+### Evidence stitched together, and lists in disguise
+
+**How it reads.** Separate items get joined by glue: "The second report is just as telling." Or it goes the other way: three one-sentence paragraphs in a row starting "The first", "The second", "The third", or four parallel examples run together after "For example:".
+
+**What it costs.** Glue claims a connection, and the reader spends effort looking for it. A buried list is hard to scan.
+
+**What to do.** Parallel evidence is a list, so make one. The same newsletter draft had strung four sources into prose with "the counter-example is just as concrete" and "the macro confirms". I put the parallel ones in bullets and kept prose for the one with more to it.
+
+**Leave it when** each item develops the last. Then prose is right, and bullets would hide the reasoning.
+
+### The takeaway in a box
+
+**How it reads.** The conclusion is packaged as a named checklist, a numbered framework, or a section labelled "So what?"
+
+**What it costs.** One idea gets dressed as five, and the reader is told they can skip what came before it.
+
+**What to do.** Try it as a sentence. That draft also had a boxed five-question callout, "The Judgment Check". I deleted the box and wrote "the human is still responsible for every facet of the delivery. Period."
+
+**Leave it when** someone will really work through it with the page open.
+
+### A name for an ordinary idea
+
+**How it reads.** "The supervision paradox." "What I call the acceleration trap."
+
+**What it costs.** The reader has to learn a term nobody else uses, and the term tends to replace the explanation.
+
+**What to do.** Drop the name and keep the observation. "The supervision paradox means managers spend more time checking work" becomes "Managers spend more time checking work." If somebody else coined it, credit them.
+
+**Leave it when** the piece has explained the idea and needs to refer back to it often.
+
+---
+
+## 5. The piece talking about itself
+
+### Announcing
+
+**How it reads.** The writing says where it is in its own argument. "Let's look at why." "In this post we'll cover." "What does this look like in practice?" "Think about what this means." "That was the high-level view." "All three sections circle the same question."
+
+**What it costs.** It delays the thing it's announcing, and the reader has to follow the outline as well as the thought.
+
+**What to do.** Cut it and read across the join. "And here's why that's a problem and not just an inconvenience: nobody owns the list" becomes "Nobody owns the list." If the next point no longer follows, an idea is missing there, and a better announcement won't supply it.
+
+**Leave it when** the document is long and the signpost helps someone decide where to read.
+
+### Performed feeling
+
+**How it reads.** The sentence advertises honesty, surprise, generosity or struggle.
+
+| As drafted | With the performance out |
+|---|---|
+| "I'll be honest, the pilot failed." | "The pilot failed." |
+| "The researcher did the work I wish more people would. They pulled the postings." | "The researcher pulled the postings." |
+| "Usage doubled in the quietest month, which is the part that surprised me." | "Usage doubled in the quietest month." |
+| "Now the part that took me longest to see." | (cut, and write the part) |
+
+**What it costs.** It tells the reader how to feel about a fact before the fact has had a chance.
+
+**What to do.** Say the thing. Credit a source by saying what it did.
+
+**Leave it when** the feeling is the information. "We expected the opposite" tells the reader something about the result. "I want to be careful about that number" stays if a real doubt follows. A true change of mind can be the whole story.
+
+---
+
+## 6. Performance
+
+One of these in a piece can be earned. As a habit, the reader hears the habit.
+
+### Fragments for drama
+
+**How it reads.** "Built, styled, shipped-ready." "That's it. That's the mechanism." A one-line paragraph after every long one.
+
+**What it costs.** Each fragment says "this matters" and adds nothing else. After a few, the reader stops believing it.
+
+**What to do.** Join it to its neighbour: "It came back built, styled and ready to ship." If it only repeats the sentence before it, cut it.
+
+**Leave it when** it turns a corner plainly, the way "More below." does, or it's how this person talks.
+
+### The reveal
+
+**How it reads.** A run-up before an ordinary fact. "Here's the thing." "But here's the critical difference:" "The result: generic solutions don't fit." "The line I keep coming back to: teams ask AI to fix a problem they never measured." A question asked only so it can be answered belongs here too.
+
+**What it costs.** After the drumroll, the fact looks smaller than it is.
+
+**What to do.** Start at the fact. "Generic solutions don't fit." "Teams ask AI to fix a problem they never measured."
+
+**Leave it when** the colon introduces a list, a quotation or a definition, or the reader is really asking that question at that point.
+
+### A closing line on every section
+
+**How it reads.** Section after section stops on a short, wise beat. "The machine can't hold the bag. So the bag is still yours." "You have a measurement problem wearing an AI costume." Or the ending goes back to the image from the opening, to feel complete.
+
+**What it costs.** The reader hears the next one coming and stops taking what's before it seriously.
+
+**What to do.** Read the section without its last line. If nothing useful went, leave it off. If there's a real point in it, say it in one breath: "The machine can't hold the bag, so it's still yours." An AI draft of an essay on my blog came back at the end to its opening image, "I keep coming back to the iceberg," and then asked readers to write in. I cut both.
+
+**Leave it when** the last line tells the reader something they didn't have until they got there.
+
+### The same length, the same finish
+
+**How it reads.** Sentence after sentence at the same length and the same level of polish:
 
 > Our platform helps teams reduce their stale pipeline significantly. We use AI to automatically generate next-step actions for every deal. Teams can review these actions just like any other workflow. This approach saves time and reduces manual effort.
 
-Four sentences, all 10 to 14 words. No variation. It reads like a stuck record.
+**What it costs.** Nothing stands out, so the reader can't tell which sentence matters.
 
-**Fix:**
+**What to do.** Look at how the ideas relate and let that set the lengths: "Our platform uses AI to write the next step for every deal, and teams review those steps like any other workflow. That saves time and manual effort, and it helps teams cut stale pipeline." There's more in [sentence rhythm](principles/sentence-rhythm.md). When you edit someone else, leave their asides, run-ons and flat endings alone, and don't add any to look human.
 
-- Vary sentence length deliberately.
-- Short sentences (5 to 12 words) for emphasis and punch.
-- Longer ones (15 to 30+ words) for context and building energy.
-- Read aloud to hear the rhythm.
-- The no-more-than-three rule: avoid three or more similar-length sentences in a row.
+**Leave it when** it's a set of steps or a specification, where sameness helps.
 
-### 2.13 The Summary Paragraph
+### Dashes and colons
 
-**Max:** 0 per piece.
-
-AI loves to summarize what it just said: "In summary, we've explored how AI is transforming operations, discussed the key benefits, and outlined the implementation steps."
-
-**Fix:** Say it once, say it well, stop.
+Dashes were the famous tell for a while. They're ordinary punctuation, and one that holds a real aside can stay. If every sentence on the page pauses before it delivers, the pause is the habit, and swapping dashes for colons keeps the pause. Join the two halves with an ordinary word, or make two sentences.
 
 ---
 
-### 2.14 Cadence and Rhythm Tells (Over-Performed Rhythm)
+## 7. Stock and inflated words
 
-Good rhythm varies sentence length and reads naturally aloud (see Gary Provost's read-aloud framework). Section 2.12 covers the *monotony* failure — uniform sentences that drone. This block covers the opposite failure: rhythm that is *over-performed*, where drama is manufactured through fragments, staccato, and reveal scaffolding. Section 2.12 is too flat. Section 2.14 is too theatrical. Both read as AI. They are siblings, not duplicates — a draft can pass 2.12 with good length variety and still fail 2.14 because every variation is deployed for drama.
+**What they cost.** Each one takes the place of a word that would have said something, and a reader who has seen it a thousand times skips it. This list will date. Add what you see in your own drafts, and take out what has stopped turning up.
 
-This is the tell that survives a lexical scan. The vocabulary is clean, the sentence lengths vary, every banned phrase is gone, and the piece still reads as AI because the *rhythm* is performing. It keeps clearing its throat, announcing what is coming, landing on a punchy fragment, then doing it again.
-
-#### 2.14a Fragment-for-Drama
-
-**Max:** 0-1 per piece. A deliberate fragment is fine; a *habit* of them is the tell.
-
-A sentence is amputated into a fragment to manufacture weight. The fragment adds no information — it only signals "this is important."
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "Built, styled, shipped-ready." | "It came back built, styled, and ready to ship." |
-| "That's it. That's the mechanism." | "That's the mechanism." (one statement, not a drumroll) |
-
-#### 2.14b Self-Narrating Meta-Sentences
-
-**Max:** 0 per piece.
-
-The writer narrates their own essay — flagging that a point is hard, that they took a while to see it, that they are about to go somewhere. This is throat-clearing dressed as intimacy. Distinct from 2.10 (which tells the *reader* to think); here the writer narrates their *own* process.
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "That's the moment worth sitting with." | (cut entirely — sit with it by writing the next sentence) |
-| "Now the part that took me longest to see." | (cut — if it took you longest, show why it is hard, do not announce it) |
-| "Here's where I want to take it somewhere they don't." | "The original stops at accountability. Two things it names don't transfer." |
-
-#### 2.14c Reveal Scaffolding
-
-**Max:** 0 per piece.
-
-A runway is built before the point so the point lands as a "reveal." The scaffolding — "here's the thing," "the line I keep coming back to:" — is pure setup. Overlaps 2.7 but is specifically the *rhythmic* pause-then-deliver move.
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "And here's the thing: it wasn't wrong, exactly." | "It wasn't wrong, exactly." |
-| "The line I keep coming back to: teams ask AI to fix a problem they never instrumented." | "Teams keep asking AI to fix a problem they never instrumented." |
-
-#### 2.14d Aphoristic Staccato Closers
-
-**Max:** 0-1 per piece.
-
-Paragraphs and sections close on a short, declarative, quasi-profound beat — often a two-part staccato ("The machine can't hold the bag. So the bag is still yours."). One earned punch is voice; closing *every* section this way is a tic. Related to 2.5 (vacuous wisdom); 2.14d is about the *staccato rhythm* of the closer even when the content is real.
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "The machine can't hold the bag. So the bag is still yours." | "The machine can't hold the bag, so it's still yours." (one breath, not two beats) |
-| "You have a measurement problem wearing an AI costume." | "That's a measurement problem, not an AI opportunity." (state it; do not perform it) |
-
-#### 2.14e Structural Narration (the essay narrating its own argument)
-
-**Max:** 0 per piece.
-
-Distinct from 2.14b (narrating one's own *process*) and 2.10 (telling the *reader* to think): here the prose narrates **where you are in the argument** — recapping the section just finished, announcing the relationship between sections, or labeling a transition as a transition. It is the connective tissue announcing itself instead of connecting. Cut it; let the next point land and trust the reader to feel the join.
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "That was the altitude view. This month two things sharpened it into something I hadn't seen before:" | "This month it got specific." |
-| "Here's the catch, and it connects back to the earlier section." | "But you don't get to be a framer without first having built frames." (just make the point) |
-| "All three sections circle the same unanswered question:" | (cut the meta-frame; ask the question) |
-| "And here's why that's a problem and not just an inconvenience:" | "And the responsibility never moved with the work." |
-
-#### 2.14f Performed Stance (announcing honesty, surprise, or generosity instead of having it)
-
-**Max:** 0 per piece.
-
-A sentence advertises the writer's emotional posture — candor, surprise, fairness, generosity toward a source — rather than demonstrating it. The hedge, surprise, or credit should be specific and embedded, not announced. Name the specific worry, not the clean hedge.
-
-| AI Pattern (over-performed) | Human Alternative |
-|------------------------------|-------------------|
-| "Caveat worth saying out loud: it's a sample of postings, not a census." | "It's a sample of postings, not a census." |
-| "The researcher did the work I wish more people would. They pulled the postings..." | "The researcher pulled the job postings..." (credit by citing the work, not by praising it) |
-| "which is the part that surprised me" | (cut — if it is surprising, the fact carries the surprise) |
-| "I'm not going to pretend that reconciles cleanly." | (cut — hold the two facts side by side) |
-
-**The read-aloud test for 2.14:** Provost's read-aloud test catches monotony, where the prose drones. The 2.14 test is the inverse — read it aloud and ask whether it sounds like someone performing a TED talk to themselves. If every few sentences lands a mic-drop, the rhythm is manufactured. Real voice has stretches of flat, ordinary connective prose between the punches.
-
----
-
-### 2.15 Competent Smoothness (the tell that survives all of Categories 1-4)
-
-The hardest failure to catch: a draft with zero banned phrases, clean structure, no voice violations, and every number sourced — and it is *still* recognizably AI. It passes every lexical and structural gate and reads as machine-made anyway, because it is *evenly built*. This is what remains once every obvious slop token is gone: not slop, but smoothness.
-
-It shows up as four architecture-and-register habits, none of which any pattern-match can see:
-
-| Habit | AI default | Human alternative |
+| Kind | What to do | Leave it when |
 |---|---|---|
-| **a. Aphorism over enumeration** | Land the paragraph on a quotable abstraction that names the *shape* of the idea ("the work most in need of a human is the work that arrives looking like it doesn't") | List the literal particulars the abstraction stands in for ("the hundred small calls about emphasis and structure and which capability claims were true enough to show a customer"). The fix for a faux-profound landing is often replace-with-concrete, not just delete. |
-| **b. News-as-spine** | Open the section with the strongest available news hook, then append the take | Open with your own *causal model*; demote the news or data to evidence the model explains |
-| **c. Takeaway-as-widget** | Package the actionable into a boxed checklist, numbered framework, or labeled callout | Land the same payload as one flat declarative sentence ("the human is still responsible for every facet of the delivery. Period.") |
-| **d. Uniform finish** | Smooth every sentence to the same even, declarative polish | Leave the roughness real voice has: a bare interjection, a one-word sentence, caps for stress, an em-dash mid-thought. Stop one polish-pass short of uniform. |
+| **Filler openings.** It's worth noting, it's important to understand, what this means is, in today's landscape, in essence, in terms of, when it comes to, at the end of the day, as we all know | Start at the fact. "It's worth noting that revenue dropped 15%" becomes "Revenue dropped 15%." | "What this means is" introduces a real translation |
+| **Enthusiasm.** Revolutionary, game-changing, transformative, cutting-edge, best-in-class, industry-leading, world-class, groundbreaking, unprecedented, disruptive, seamless | Say what the thing does. If the draft doesn't say, ask | It's literally true and sourced |
+| **Labels for a relationship.** Paradox, collision, tension, dichotomy, validates, represents, the implications extend beyond | Say what is pulling against what, or what follows | A result does validate a stated hypothesis |
+| **Change with no before or after.** Reshaping, reimagining, redefining, revolutionizing, "highlighting its importance", "reflecting broader trends" | Say what it was and what it is now, or cut it | The sentence already says both |
+| **Dodges for "is".** Serves as, acts as, functions as, stands as, marks a | "This serves as a reminder" becomes "This is a reminder", or give the reminder | One thing stands in for another: "the hall acts as a shelter in winter" |
+| **Adverbs for weight.** Quietly, deeply, fundamentally, increasingly, remarkably, arguably, truly, genuinely, simply | Take it out and see whether anything changed | It's information. Somebody did leave quietly |
+| **Formal joins.** Furthermore, moreover, additionally, subsequently, nevertheless, consequently | Use "also", "but", "then" or nothing. If the link disappears, the order needs fixing. "Consequently" claims a cause, so see section 1 | Legal and academic forms expect them |
+| **Office talk.** Leverage, synergy, holistic, streamline, operationalize, facilitate, utilize, align, bandwidth, learnings, touchpoint, deliverable, circle back, move the needle | Use the verb a normal person would. "Leverage your content assets" becomes "Use what you've already published" | It's the technical term. Networks have bandwidth |
+| **Guru.** Unlock the secrets, master the art, discover the hidden framework, the ultimate guide, thought leader | It puts the writer above the reader. "The ultimate guide to onboarding" becomes "How to onboard a new hire" | You're quoting a title |
+| **Hustle.** 10x your output, crush the competition, growth hack, level up, grind | Say what changed and by how much, if you know. If you don't, cut it | It's a joke and reads as one |
+| **Model favourites.** Delve, tapestry, landscape, realm, testament, pivotal, crucial, harness, robust, ecosystem, paradigm | Use the plain word | It's exact. "Robust" belongs in a statistics paper |
 
-**Why no gate catches it:** each sentence is locally clean, so Categories 1 and 2 pass; the voice is plausible, so Category 3 passes; the claims are sourced, so Category 4 passes. The tell lives in the *relationship between* sentences and in the choice of *what to land on* — above the altitude any pattern-match operates at. A structural compression pass sees padding but not register. Only a read-aloud against a real human voice catches it.
-
-**The diagnostic question:** *"If I handed this to the author, would they rewrite the architecture, or just tweak words?"* If a competent writer would re-spine the section (lead with their own model), re-land the closers (concrete over aphorism), un-box the takeaways, and re-roughen the finish, the draft has competent smoothness even though it scored clean. In one documented case, an AI draft passed every lexical and structural gate and was still heavily rewritten by its author on voice grounds — the rewrite touched architecture, not vocabulary.
-
----
-
-## Category 3: Voice Violations
-
-**Tolerance:** Zero instances. **Detection:** Judgment-based reading. **Time:** 3-4 minutes (combined with Category 4).
-
-Read with the question: "Would my most skeptical reader trust this paragraph?"
-
-### 3.1 Guru Language
-
-- "Unlock the secrets to..." / "Master the art of..."
-- "Discover the hidden framework..." / "Transform your approach..."
-- "The ultimate guide to..."
-
-These position the writer above the reader and break practitioner solidarity.
-
-**Fix:** Replace revelation with observation. "Unlock the secrets to better content" becomes "Here's what worked after testing 40 different editorial workflows."
-
-### 3.2 Hustle-Culture Contamination
-
-- "10x your content output" / "Crush your competitors"
-- "Growth hack your editorial process" / "Level up your..."
-- "Grind through your content calendar"
-
-This alienates experienced operators who have been through enough hype cycles to be allergic to it.
-
-**Fix:** Replace intensity with specificity. "10x your content output" becomes "We went from 4 posts a month to 12 by automating research and first drafts."
-
-### 3.3 Consulting-Speak Contamination
-
-- "Leverage your content assets" / "Optimize stakeholder alignment"
-- "Synergize cross-functional inputs" / "Drive holistic content strategy"
-- "Operationalize the framework"
-
-This creates distance and makes prose read like a slide deck.
-
-**Fix:** Use the verb a normal person would use. "Leverage your content assets" becomes "Reuse your best-performing posts."
-
-### 3.4 Passive Authority Voice
-
-- "Research suggests..." / "Studies have shown..."
-- "It has been demonstrated that..." / "Experts agree..."
-
-This communicates nothing without specifics.
-
-**Fix:** Cite a specific source, or own the opinion. "Studies show content quality matters" becomes "A 2025 study found only 5% of firms achieve AI value at scale."
-
-### 3.5 False Vulnerability
-
-- "I'll be honest..." / "This keeps me up at night..."
-- "And yes, I'm openly in love with..."
-- "If I'm being transparent..."
-
-Performative vulnerability is the opposite of trust-building. It signals you are about to sell, not share.
-
-**Fix:** Show vulnerability through specifics; do not announce it. "We tried X and it failed" beats "I'll be honest, this was hard." The reader should feel it, not be told about it.
-
-### 3.6 Invented Concept Labels
-
-Ad-hoc compound terms presented as established concepts: "supervision paradox," "acceleration trap," "alignment gap," "workload creep."
-
-This makes you sound like you are manufacturing thought leadership instead of sharing real insight. Readers sense the invention.
-
-**Fix:** If the concept needs a label, cite who coined it. If you coined it, earn it with three or more paragraphs of supporting evidence, or at least three data points.
-
-### 3.7 False Ranges
-
-- "It's both X and Y" / "at once X and Y"
-- "simultaneously X and Y" / "From X to Y" where the endpoints are not on a real scale
-
-**Fix:** Pick the more important one. Or show the tension with actual evidence.
-
-### 3.8 Historical Analogy Stacking
-
-**Max:** 1 historical analogy per piece.
-
-Three or more historical comparisons in one piece: "Like the printing press... Like the Industrial Revolution... Like electricity..."
-
-**Fix:** Make the one analogy earn its place with specific parallels.
+Quotations, technical terms and legal wording aren't on the list.
 
 ---
 
-## Category 4: Content Sins
+## 8. Outbound and sales email
 
-**Tolerance:** Zero instances. **Detection:** Editorial judgment. **Time:** Combined with Category 3.
+A cold email goes to someone who didn't ask for it, so a wasted line costs more here. The groupings are adapted from Jordan Crawford's problem-validation-proposition methodology.
 
-These are deeper structural problems. They require rethinking sections, not rewriting sentences.
-
-### 4.1 Fabricated Precision
-
-Uncited metrics like "Companies see a 47% improvement" or "Teams report 3.2x faster production." No source, methodology, or sample size. This is the content version of hallucination.
-
-**Fix:** Every number needs a source or an honest label. Unsupported claims become qualitative: "Teams that automate research consistently ship faster."
-
-**Scholarslop warning:** for content that cites academic research, verify that the cited papers actually exist. AI-generated citations to nonexistent papers are a documented class of slop. If you cannot link to the original paper, do not cite it.
-
-### 4.2 Stat Recycling
-
-The same statistic appears three or four times with slightly different framing. AI anchors on a strong number and reuses it because it is the most relevant data in context.
-
-- First use: the cited stat with source and full context.
-- Later uses: a vivid image instead of repeating the number.
-
-**Image bank (examples):** backlog problems become "debt spiral" or "triage paralysis"; trust erosion becomes "poisoned well" or "alert-fatigue doom loop"; manual work becomes "hamster wheel"; tool sprawl becomes "dashboard theater."
-
-### 4.3 Section-Level Pitch-Slapping
-
-An entire paragraph or section could be lifted directly into a sales deck. The problem framing sets up a product too perfectly.
-
-**The sales-deck test:** copy the suspicious paragraph into a sales deck. If it fits without modification, rewrite it. Editorial content should analyze the problem without prescribing a specific solution category.
-
-**Detection rules:**
-
-- The paragraph focuses on what a product does, not on what the problem is.
-- Language includes "market category failure," "paradigm shift," "fundamental limitation."
-- It uses a company's exact category-positioning language.
-- It ends with an implicit "you need [our solution category]" conclusion.
-
-### 4.4 Signposted Conclusions
-
-- "Despite its challenges, X remains..." / "While not without limitations..."
-- "In conclusion..." / "To sum up..."
-
-**Fix:** End with the strongest claim or the most interesting open question. No wrapping-up-the-essay language.
-
-### 4.5 Listicle in a Trench Coat
-
-Three or more consecutive one-sentence paragraphs masquerading as flowing prose: "The first... The second... The third..."
-
-**Fix:** Vary paragraph length. Some short, some with two or three connected sentences building on each other.
-
-### 4.6 One-Point Dilution
-
-A single insight padded to article length by restating it in different words, adding examples that carry no new information, and elaborating on obvious implications.
-
-**Fix:** If you have one point, write a short piece. Three tight paragraphs beat ten diluted ones.
-
-### 4.7 Analogy Scarcity
-
-If a powerful analogy appears twice, retire it after the first use.
-
-- First: "AI agents operate at machine speed."
-- Second: "Traditional processes can't keep pace with autonomous systems."
-- Third: "Velocity mismatch between detection and response."
-
-**Never:** the same metaphor repeated four or more times through a piece.
+| Pattern | What it costs | Try | Leave it when |
+|---|---|---|---|
+| **Empty personalization.** "Congrats on your funding round!" "I saw you were hiring." | It shows that anyone could have sent this | Connect what you noticed to a problem it gives them, if you know one. If you don't, leave it out | You know them and mean it |
+| **The "about us" opening.** "Hi, I'm [Name] from [Company]. We're a leading provider of" | They read about you before they have a reason to | Open on their situation, then say who you are in a clause | They asked who you are |
+| **Every feature at once.** "Automated scheduling, real-time alerts, 40+ integrations, customizable dashboards" | They have to work out which one matters, and won't | The one that matters to them, with proof if you have it | They sent a requirements list |
+| **Form-letter language.** "I hope this email finds you well." "Per my previous correspondence." | It reads as sent to a thousand people | Begin with the reason you're writing | The setting is formal and expects it |
+| **Asking for time too early.** "Can I get 30 minutes on your calendar?" | You want half an hour and haven't said why | A smaller ask, for something you really have: "Want the full analysis?" | They've shown interest |
+| **Names without relevance.** "We work with Google, Microsoft and Amazon." | A small company learns that you serve big ones | What a company like theirs did with it, if it's true and you're allowed to say | They asked for references |
+| **The empty check-in.** "Just checking in." "Wanted to circle back." | One more email with nothing in it | Bring something new, or don't send it | They promised an answer by a date that has passed |
 
 ---
 
-## Section 5: Outbound and Sales Copy — The Deadly Sins
+## 9. Landing pages and conversion copy
 
-These destroy outbound copy specifically. Adapted from Jordan Crawford's problem-validation-proposition methodology.
+| Pattern | What it costs | Try | Leave it when |
+|---|---|---|---|
+| **Nothing specific.** "Dramatically improved results." | The reader has nothing to check | A real figure, with who was measured and when. Without one, describe exactly what the product does. Never fill the gap with a number that sounds right | There's no result yet, and the page says so |
+| **Features with no use.** "Real-time analytics dashboard." | The reader has to translate it, and may not bother | What they can do with it: "Watch the numbers change as they come in" | The buyer is comparing specifications |
+| **No clear next step.** "Feel free to reach out if interested." | A willing reader doesn't know what happens next | One action, and what they get for it: "Reply 'yes' and I'll send the analysis" | The page is only there to inform |
+| **The vendor's words.** "Enable seamless collaboration." | The reader doesn't recognise their own problem | The words customers use in calls, reviews and support tickets | The reader's own trade uses the term |
+| **Could be anyone's.** "Your trusted partner." "We help companies grow." | It's as true on a competitor's page, so it gives no reason to choose | The thing you do that they don't. If you can't name one, better copy won't help | It's a line under a page that has already said it |
+| **Selling before it's relevant.** Opening on the company, the features or a meeting | The reader hasn't seen themselves on the page yet | Their situation first, then what you do about it | They came to buy. A pricing page can start with prices |
 
-### 5.1 Empty Personalization
-
-> "Congrats on your funding round!"
-> "I saw you were hiring..."
-> "Noticed you're in the [industry] space..."
-
-**Why it fails:** it is not connected to a validated insight. It screams "template."
-
-**The fix:** personalization must connect to a relevant insight about *their* situation, not a generic event.
-
-### 5.2 The "About Us" Monologue
-
-> "Hi, I'm [Name] from [Company]. We're a leading provider of..."
-
-**Why it fails:** nobody cares about you until you prove relevance to them.
-
-**The fix:** open with value for them. Earn the right to introduce yourself.
-
-### 5.3 Feature Vomit
-
-> "Our platform includes automated scanning, real-time alerts, integration with 40+ tools, customizable dashboards, and AI-powered analysis..."
-
-**Why it fails:** features without context are noise. There is no connection to their pain.
-
-**The fix:** one benefit that matters to them, with proof.
-
-### 5.4 Robot-Speak
-
-> "I hope this email finds you well."
-> "I would like to inquire about..."
-> "Per my previous correspondence..."
-> "At your earliest convenience..."
-
-**Why it fails:** it triggers instant "sales email" detection. It feels automated.
-
-**The fix:** write like a human. Short sentences. Natural language.
-
-### 5.5 Premature Calendar Grabs
-
-> "Can I get 30 minutes on your calendar?"
-> "Would you be open to a quick call?"
-> "Let me know when you're free to chat."
-
-**Why it fails:** you have not earned the right to ask for their time.
-
-**The fix:** earn engagement first with a softer ask — "Curious if this resonates?" / "Want the full analysis?" / "Worth exploring?"
-
-### 5.6 Contextless Name-Dropping
-
-> "We work with Google, Microsoft, and Amazon."
-> "Trusted by Fortune 500 companies."
-
-**Why it fails:** without explaining relevance to them, it is just bragging.
-
-**The fix:** connect social proof to their situation. "Teams like [a similar company in their space] used this to..."
-
-### 5.7 Generic Check-Ins
-
-> "Just checking in..."
-> "Following up on my previous email..."
-> "Wanted to circle back..."
-
-**Why it fails:** it adds zero new value. Just noise.
-
-**The fix:** each touchpoint delivers fresh insight or value.
+**The article that is secretly an ad.** The problem is framed so that one product fits it perfectly. The paragraph describes what a product does more than what the problem is, or borrows a company's positioning language, or ends on an implied "so you need one of these". Try pasting it into a sales deck. If it fits without a change, a reader who came for analysis will start reading the rest as selling. Explain the problem without steering, and if you have something to sell, say so in a section that's plainly an offer.
 
 ---
 
-## Section 6: Conversion Copy Auto-Fail Conditions
+## 10. Newsletters
 
-These flaws cap your copy at a maximum score. Fix them before anything else.
-
-### 6.1 Zero Specificity
-
-**Score cap:** max 6.5 if no specific numbers are present.
-
-Vague claims with no numbers or evidence: "Significantly faster," "Dramatically improved results," "Many customers see great outcomes."
-
-**The fix:** add specific numbers, percentages, timeframes. "71% faster." "From 8 hours to 40 minutes." "347 customers in the past quarter."
-
-### 6.2 All Features, No Benefits
-
-**Score cap:** max 6.0 if benefit translation is missing.
-
-Describing what it *is* instead of what it *does* for them: "AI-powered automation platform," "Real-time analytics dashboard," "Cloud-native architecture with microservices."
-
-**The fix:** translate every feature to an outcome. "Stop spending 8 hours on manual review." "See problems before your customers do." "Works from day one, scales as you grow."
-
-### 6.3 Missing Clear CTA
-
-**Score cap:** max 6.5 if the CTA is unclear or missing.
-
-"Feel free to reach out if interested," "Learn more on our website," or no CTA at all.
-
-**The fix:** a single, clear, low-friction action. "Reply 'yes' and I'll send the analysis." "Book 15 minutes: [link]."
-
-### 6.4 Vendor-Language Dominance
-
-**Score cap:** max 6.5 if jargon-heavy.
-
-Words they would never use themselves: "Optimize operational efficiency," "Enable seamless collaboration," "Transform your digital landscape."
-
-**The fix:** use their actual vocabulary. "Get more done with less hassle." "Work together without the email chaos."
-
-### 6.5 Generic, Interchangeable Copy
-
-**Score cap:** max 6.0 (differentiation below 4 is a poison pill).
-
-Copy that could be any competitor's: "We help companies grow," "Best-in-class solutions," "Your trusted partner."
-
-**The fix:** be specific to your differentiation. "The only platform that auto-generates fix PRs." "Built by practitioners, not consultants."
-
-### 6.6 Premature Sell
-
-**Score cap:** kills response rates completely.
-
-Pitching before establishing relevance: opening with a company description, leading with features, asking for a meeting before providing value.
-
-**The fix:** value first, pitch second. Lead with an insight about them. Establish relevance before asking. Earn the right to sell.
+- **The same link four times.** It makes one source look like several. Link it once in each section, where the source is introduced.
+- **A section that needs another section.** People jump around, so "more on that in section 3" doesn't help much. Add the half-sentence that lets each section stand. "We covered this last week" is different: it gives a regular reader the thread.
+- **Nobody in it.** If the writer has done the thing being discussed, the third person can hide the best evidence in the issue. Ask them. Don't write "I've seen this myself" on their behalf.
 
 ---
 
-## Section 7: AI Composition Tropes
+## When the device is earned
 
-Subtler than the patterns in Categories 1 and 2, but equally damaging to credibility. Several overlap with Category 1 and 3 patterns; they are grouped here as a cross-cutting check specifically for AI-generated composition habits.
+Every device here can be somebody's voice. A fragment that lands a specific, surprising detail is doing something, and so is a metaphor that explains how a mechanism works. Two questions sort most cases:
 
-### 7.1 Invented Concept Labels
+- **Take it out. What went?** If meaning went, put it back. If only drama went, leave it out.
+- **Is this once, or every time?** Look at what the rest of the page is doing before you decide.
 
-See 3.6. Ad-hoc compound terms presented as established concepts.
+Then read the piece aloud. Where it drones, sentences probably want joining. Where it sounds like a talk with pauses left for applause, take the drama out. Long stretches of ordinary sentences are fine.
 
-> "The supervision paradox means that..." / "What I call the acceleration trap..."
-
-### 7.2 False Vulnerability
-
-See 3.5. Announcing vulnerability instead of showing it.
-
-> "I'll be honest..." / "If I'm being transparent..."
-
-### 7.3 Magic Adverbs
-
-See 1.5. Adverbs doing the heavy lifting instead of the verb.
-
-> "quietly reshaping" / "fundamentally changing" / "increasingly important" / "deeply relevant"
-
-### 7.4 Vague Attributions
-
-See 1.7. Phantom sources that sound authoritative but say nothing.
-
-> "Experts agree..." / "Research shows..." / "Industry leaders believe..."
-
-### 7.5 "Serves As" and Avoidance Verbs
-
-See 1.6. Pompous alternatives to direct verbs.
-
-> "This serves as a reminder..." / "The platform acts as a bridge..."
-
-### AI Composition Tropes Checklist
-
-- [ ] Zero invented concept labels (unless attributed to a named source)
-- [ ] Zero false-vulnerability announcements
-- [ ] Zero magic adverbs (quietly, fundamentally, increasingly, remarkably, arguably)
-- [ ] Zero vague attributions (experts say, research shows, studies suggest)
-- [ ] Zero "serves as" / "acts as" / "functions as" constructions
-
----
-
-## Newsletter-Specific Patterns
-
-These apply to newsletter content in addition to the categories above.
-
-**N1. Labeled "So What?" Sections (max: 0).** Fold the insight into the final one or two sentences of the section, naturally.
-
-**N2. Repeated Hyperlinks to the Same URL (max: 1 per section).** One source-citation link in the header area. Remove the duplicate inline links.
-
-**N3. Internal Cross-References and Inside Baseball (max: 0).** "More on that in section 3" — each section should stand alone.
-
-**N4. Duplicate Contrarian Section (max: 0).** If a contrarian take covers the same topic as a main section, fold it into that section as a turn.
-
-**N5. First-Person Over Third-Person.**
-
-- Bad: "This is a buying-motion design challenge, not a headcount challenge."
-- Good: "I've bought software for a decade. I fall in the 67% myself."
-
-**N6. Conversational Hedging Over Declarative Certainty.**
-
-- Bad: "AI is a multiplier, not a transformer."
-- Good: "Basically, AI is a multiplier, not a transformer — to be simplistic about it."
-
----
-
-## Earned Technique vs AI Pattern
-
-Every device in this taxonomy (the fragment, the em-dash, the metaphor, the one-line closer) can be either voice or slop. The same sentence shape reads as craft in one draft and as a tell in another. The difference is not the device. It is whether the device is load-bearing.
-
-An earned technique carries information or changes the reader's understanding. A fragment that lands a specific, surprising particular is earned. A fragment that only signals "this is important" is a tell. An em-dash that holds a genuine aside is earned; an em-dash that manufactures a dramatic pause is a tell. A metaphor that makes an abstract mechanism concrete is earned; the same metaphor on its fourth appearance is a tell.
-
-Two tests separate them:
-
-- **The information test.** Remove the device. If the sentence loses meaning, it was load-bearing — keep it. If it only loses drama, cut it.
-- **The frequency test.** One earned fragment per piece is voice; a habit of them is a tic. The tell is rarely a single instance; it is the pattern.
-
-This is why the counts in Category 2 are budgets, not bans. Zero em-dashes is not the goal; performed em-dashes are. Judge each device by what it does, not by what it is.
-
----
-
-## A Representative Banned-Word List
-
-This is a short, illustrative set, not an exhaustive lookup table. The point is to recognize the *class* of word, then extend the list with the tells specific to your own drafts. Tiered by severity.
-
-**Tier 1 — always kill (any content type):** synergy, ecosystem, leverage (as a verb), holistic, robust, streamline, cutting-edge, best-in-class, thought leader, paradigm, disruptive, revolutionary, game-changing, transformative, unprecedented, world-class, delve, tapestry, landscape (as metaphor). Also kill the abstract-framing labels ("paradox," "collision," "dichotomy") and the superficial -ing words ("reshaping," "reimagining," "redefining," "revolutionizing").
-
-**Tier 2 — kill in short-form, social, and outbound:** utilize, facilitate, methodology, strategize, incentivize, proactive, deliverable, learnings, touchpoint, journey (as marketing), pivot (as buzzword), bandwidth (non-technical), align (as corporate verb), harness, unpack. Also kill the avoidance verbs ("serves as," "acts as," "functions as," "stands as").
-
-**Tier 3 — flag in long-form (may be acceptable with context):** furthermore, moreover, additionally, consequently, nevertheless, henceforth, aforementioned. These are not auto-kill in long-form, but flag them. If you need the transition, the logic between paragraphs is probably weak. Fix the logic instead.
-
----
-
-## The 3-Tier Pre-Publish Workflow
-
-### Tier 1: Automated Search (2-3 minutes)
-
-Search-and-replace for Category 1 (banned phrases). If any match, delete or rewrite on the spot.
-
-- [ ] Filler openers: zero
-- [ ] Abstract framing words: zero
-- [ ] Generic enthusiasm: zero
-- [ ] Formal transitions: zero
-- [ ] Magic adverbs: zero
-- [ ] Avoidance verbs: zero
-- [ ] Vague attributions: zero
-- [ ] Superficial -ing words: zero
-- [ ] Tier 1 banned words: zero
-
-### Tier 2: Visual Scan (3-4 minutes)
-
-Read for shape, not content. Count the structural patterns.
-
-- [ ] **Combined dramatic-pause budget (§2.0): em-dashes + colon-sentences + dramatic fragments ≈1 per 150 words, one shared pool**
-- [ ] Em-dashes: ≤2 per article (inside the §2.0 pool)
-- [ ] Colon-sentences: ≤3 per article (inside the §2.0 pool)
-- [ ] Tricolons: ≤2 per piece
-- [ ] Aphorism endings: zero
-- [ ] Colon lists: converted to bullets
-- [ ] False drama, artificial revelation, meta-commentary: zero
-- [ ] "Not X. Not Y. Just Z." escalation: zero
-- [ ] Monotonous sentence length: no runs of 3+ similar-length sentences
-- [ ] **Cadence tells (§2.14): no fragment-for-drama habit, no self-narrating meta-sentences, no reveal scaffolding, no per-section staccato closers**
-- [ ] Summary paragraphs: zero
-
-### Tier 3: Judgment Read (3-4 minutes)
-
-Read with the question: "Would my most skeptical reader trust this paragraph?"
-
-- [ ] Guru language: zero
-- [ ] Hustle culture: zero
-- [ ] Consulting-speak: zero
-- [ ] Passive authority without citations: zero
-- [ ] False vulnerability: zero
-- [ ] Invented concept labels: zero (or attributed)
-- [ ] Fabricated precision: zero (every number sourced)
-- [ ] Stat recycling: later uses replaced with images
-- [ ] Pitch-slapping: no paragraphs that fit in a sales deck
-- [ ] One-point dilution: the piece earns its length
-- [ ] Scholarslop: all cited papers verified to exist
-- [ ] AI composition tropes: clean (see Section 7 checklist)
-
-### Conversion and Outbound Add-On (if applicable)
-
-Run after Tier 3 for any outbound sequence, sales email, or conversion copy.
-
-- [ ] Auto-fail check: all six conditions passed (Section 6)
-- [ ] Deadly-sins check: all seven absent (Section 5)
-- [ ] Opens with them, not you
-- [ ] Personalization connected to insight
-- [ ] No feature vomit
-- [ ] Human language, not robot-speak
-- [ ] The ask matches the engagement earned
-- [ ] Social proof has context
-- [ ] Single clear CTA
-- [ ] Contains specific numbers, not "significant" or "substantial"
-- [ ] Benefits stated, not just features
-- [ ] Uses language they would actually use
-- [ ] Distinct from competitor copy
-
----
-
-## The Ultimate Test
-
-**Read it aloud.** Does it sound like a person talking? Would you send this to a smart friend?
-
-If it sounds like marketing, rewrite it.
+Last, put the edit next to the original. If a fact appeared, a claim got surer, or a caveat or a true story went missing, put it back the way it was.

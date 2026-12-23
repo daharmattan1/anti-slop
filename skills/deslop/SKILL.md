@@ -1,62 +1,73 @@
 ---
 name: deslop
-description: "Subtractive editor that strips the lexical and cadence tells that mark writing as machine-made. Use when the user says: 'deslop this', 'remove the AI tells', 'cut the slop', 'make this sound less like AI', 'clean up this draft'. CAPABILITY: runs the draft against the slop taxonomy (banned phrases, structural pause-budget, voice violations, content sins) and returns an edited draft plus a change log. OUTPUT: the cleaned text + a list of every cut and why."
+description: "Edits a draft so it says something and sounds like a person said it. Use for 'deslop this', 'remove the AI tells', 'this sounds like AI', 'cut the slop', 'clean up this draft', 'make this sound human'. Returns the finished text, a short was/now list, and at most three questions only the writer can answer. Adds no facts."
 ---
 
 # deslop
 
-A subtractive editor. It removes the patterns that make writing read as machine-made — filler openers, over-performed rhythm, guru voice, fake precision — and returns a cleaner draft plus a record of what changed and why.
+Give the writer back a finished piece. Do the editing yourself; their job is to undo what they don't like.
 
-**What it does NOT do:** it does not give the writing a voice. Subtraction gets you to *clean*; clean is the floor, not the ceiling. Adding a voice is a separate, additive job (see the `voice-corpus`, `voice-judge`, and `agitate` skills, and `guide/02-cant-subtract-to-a-voice.md`). Run deslop first because it is cheap and certain; then do the additive work on what survives.
+## 1. Read it all before changing anything
 
-## When to use
-- "deslop this" / "cut the slop" / "remove the AI tells"
-- "make this sound less like AI" / "clean up this draft"
-- As the first, cheap pass in a content chain, before any voice work.
+Settle four things:
 
-## The detection patterns
+- **The reader and the job.** Who is this for, and what should they know or do afterwards?
+- **The form.** A notice, a how-to and a reference page should be plain and easy to look things up in. An essay or a post needs somebody deciding something. Don't push one toward the other.
+- **The point.** Say it in one plain sentence.
+- **What already works.** A detail, a claim, an odd phrase only this writer would use. Protect it.
 
-These are a **representative, editable** set — not an exhaustive lexicon. The point is the *categories* and the *reasoning*; extend the lists with the tells you actually see. Full explanations and before/after examples live in the repo's `guide/01-slop-taxonomy.md`.
+If you can't state the point, the draft doesn't have one yet, and better sentences won't supply it. Return the shortest honest version of what is there and ask for what's missing.
 
-### Pass 1 — Banned phrases (tolerance: zero; fastest)
-Delete or rewrite on sight. Representative set:
-- **Filler openers:** "It's worth noting that", "It's important to note", "In today's landscape/world", "As we all know", "In essence", "At its core", "When it comes to".
-- **Abstract framing:** "the realm of", "navigate the complexities of", "a testament to", "plays a (pivotal/crucial/vital) role", "underscores".
-- **Generic enthusiasm:** "game-changer", "revolutionary", "cutting-edge", "unlock", "supercharge", "seamless", "robust", "powerful" (as filler).
-- **Formal transitions:** "Furthermore", "Moreover", "Additionally", "That being said", "It is important to recognize".
-- **Magic adverbs (hollow intensifiers):** "quietly", "simply", "truly", "genuinely", "effectively", "significantly", "seamlessly" — cut unless they carry real information.
-- **Avoidance verbs:** "serves as", "acts as", "functions as", "stands as" — usually a dodge for "is".
-- **Vague attributions:** "studies show", "experts say", "research suggests", "many believe" — name the source or cut the claim.
+## 2. Decide, develop, stop
 
-### Pass 2 — Structure & cadence (the tell most editors miss)
-- **The shared dramatic-pause budget (the key rule):** em-dashes, colon-sentences ("The truth: X"), and dramatic sentence fragments all produce the same *pause-then-deliver* beat, so they draw from ONE budget, not three. A rough working ceiling is about one dramatic pause of any kind per 150 words. Counting only em-dashes misses the budget; count all three together.
-- **Aphoristic / staccato closers:** the two-beat mic-drop that ends a section ("X. Not Y." / "A person does."). At most one earned instance in a whole piece — never as a habit. Read each section's LAST sentence in isolation; if ~every section lands a quotable turn, flatten most of them to ordinary sentences.
-- **Tricolon abuse:** the rule-of-three rhythm ("faster, cheaper, better") used more than once or twice as decoration.
-- **Monotonous sentence length:** many sentences of near-identical length. Vary it.
-- **The summary paragraph:** a closing paragraph that restates what was just said instead of advancing.
+- **Decide what deserves to be said.** Keep what helps this reader. Three facts are usually three sentences, however long the draft is.
+- **Develop what is already there.** If the draft holds a fact and walks past what it means for the reader, say what it means, going no further than the draft supports.
+- **Stop when the reader has it.** Try the piece without its last line, then without its last paragraph. If nothing useful disappears, end earlier.
 
-### Pass 3 — Voice violations
-- **Guru language:** "the secret to", "here's the thing", "let that sink in", "master the art of".
-- **Hustle / consulting-speak:** "leverage", "synergy", "circle back", "move the needle", "double down", "at the end of the day".
-- **Passive authority:** sweeping claims with no citation, hedged into unfalsifiability.
-- **Invented concept labels:** capitalizing an ordinary idea into a Branded Framework it hasn't earned.
+## 3. Look for these, in this order
 
-### Pass 4 — Content sins
-- **Fabricated precision:** oddly specific numbers with no source ("73% of teams", "in just 4 steps") — either cite or generalize honestly.
-- **Signposted conclusions:** "In conclusion", "To sum up", "The bottom line is".
-- **One-point dilution:** a single idea stretched with restatement and padding.
-- **Same metaphor 4+ times:** retire a metaphor after its first use or two.
+The first ones do the most damage and are the easiest to miss, because every sentence involved is clean.
 
-## Workflow
-1. **Read the whole draft once** for meaning before cutting anything — you must preserve the argument.
-2. **Run the four passes in order** (banned phrases → structure/cadence → voice → content sins). Passes 1 and 4 are close to mechanical; passes 2 and 3 need judgment.
-3. **Prefer rewrite over deletion** when a flagged sentence carries real content — cut the tell, keep the point.
-4. **Read each section's last sentence in isolation** for the staccato-closer habit; this is invisible to a glyph search and is the most common surviving tell.
-5. **Return two things:** the edited draft, and a change log — one line per cut: `[category] "offending text" → fix (why)`.
-6. **Do not add anything.** If the draft is clean but lifeless, say so and hand off to the additive skills; do not manufacture a voice here.
+| Fault | How it reads | What to do |
+|---|---|---|
+| **Invented logic** | Two true facts joined by a "because", "so" or "which means" nobody established. A third example added because three sounds finished. A guess stated as flatly as a fact. | Remove the join. If the reason is the writer's main point, keep it as what they think and ask what shows it. |
+| **Nobody decided anything** | Could be about any topic with the nouns swapped. Can't be wrong. | Bring forward the claim the draft is circling, if it's there. If not, ask. |
+| **Said twice** | The point, then the point as an image, then the point as a summary. | Keep the plainest or most specific one. |
+| **A shape where the facts should be** | A quotable line that names the idea in place of the particulars. "It's not X, it's Y" where nobody thought X. "Y rather than X" for the same purpose. Threes for rhythm. | Put the particulars back if the draft has them. Otherwise say Y plainly. |
+| **The piece talking about itself** | Announcing what's coming, recapping what was said, calling a point important, honest or surprising. | Cut it and let the point arrive. |
+| **Performance** | Fragments for drama, a reveal before an ordinary fact, a closing line on every section, a question asked only to be answered. | Join it into ordinary sentences. One such beat in a piece can be earned. |
+| **Inflated or stock words** | See `references/patterns.md`. | Use the plain word, or cut. |
 
-## Honest limit
-deslop reaches *clean-generic* — a page with nothing wrong on it. Whether there is anything worth reading on it is a separate question this skill cannot answer. Pair it with a voice pass and an independent reader.
+**A match is a question.** For each one ask what it costs this reader, here. "The outage was at the payment provider, not on our servers" is a contrast that tells the reader something. So is one the story has just earned: a survey gave the team a score, a phone call showed them the workaround. "Robust" is fine in a statistics paper. Dashes, short sentences and passive verbs are not faults in themselves. Never swap punctuation or pad a sentence to get past a detector.
 
-## Bundled resources
-- `references/patterns.md` — a longer, editable pattern list you can grow with your own tells.
+## 4. Make the smallest change that fixes it
+
+A word before a sentence, a sentence before a paragraph. When the whole draft is filler, the smallest change that fixes it is a much shorter draft.
+
+Leave a line that already works, even when the piece would survive without it. A kindness to somebody in the story ("They weren't being difficult"), a doubt said out loud ("I want to be careful about that number"), an aside, a run-on, a flat ending: these are often the only places the writer shows. Cutting them is how an edit turns a person into a summary. Don't even everything out, and don't add roughness to look human. If the draft is good, return it as it came and say so.
+
+## 5. Check the edit against the original
+
+Read them side by side. The edit fails if it:
+
+- adds a fact, number, name, example, feeling or experience
+- makes a claim surer, wider or more dramatic than it was
+- changes who did something, when, or to whom
+- loses a condition, a caveat, a source or a step the reader needs
+- loses a true story or a detail only this writer could have
+- turns a statement into a command, or a question into a claim
+- loses the writer: read only the lines you cut and ask whether a person was in any of them
+
+Fix any of those before returning anything. If the draft needs a caveat it doesn't have, tell the writer. Don't write it for them.
+
+## 6. Return
+
+1. **The edited piece**, ready to use.
+2. **What changed.** The few changes that matter most, as *was* and *now*, with the reason in a few words. The writer strikes any they don't want and you put the original back, without arguing for it.
+3. **Questions, three at most.** Only what nobody but the writer can know, tied to the place it would go. "What did the buyer say after the pause?" is useful. "Can you add more detail?" is not. If the piece stands without answers, say that. If it doesn't need any, ask none.
+
+If you were given a source or samples of the writer's own work, use the source to settle facts and the samples to settle how it should sound. Never move a fact, opinion or story from a sample into the piece.
+
+## What this can't do
+
+It can't tell you whether the piece was worth writing, and a clean result is no evidence that it was. For a draft that needs an organising idea, use `agitate`. To make it shorter, `compress`. To check it against the writer's own work, `voice-judge`.

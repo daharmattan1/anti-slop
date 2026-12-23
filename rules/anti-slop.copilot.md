@@ -1,46 +1,41 @@
-# Anti-slop writing rules (GitHub Copilot)
+# Writing rules
 
-Paste into `.github/copilot-instructions.md`. These make AI-assisted prose read less like a
-machine wrote it. They are a floor — they remove known tells; they do not supply a voice.
+Add to `.github/copilot-instructions.md`. For prose a person will read.
 
-When writing or editing prose, follow these rules.
+## Before writing
 
-**Start with one question:** does the text say something specific, or does it only have the
-shape of insight? If a reader couldn't act on it, or the topic could be swapped and the text
-still work, rewrite it rather than polishing it.
+Know who is reading, what they need to understand or do, and the one thing this piece says. If you can't state that in a sentence, ask. Don't cover for it with prose.
 
-**Never use these phrases (rewrite on sight):**
-- Filler openers: "it's worth noting that", "it's important to note", "in today's landscape",
-  "as we all know", "in essence", "at its core", "when it comes to".
-- Abstract framing: "the realm of", "navigate the complexities of", "a testament to", "plays a
-  pivotal role", "underscores".
-- Generic enthusiasm: "game-changer", "revolutionary", "cutting-edge", "unlock", "supercharge",
-  "seamless", "robust", "powerful" as filler.
-- Formal transitions: "furthermore", "moreover", "additionally", "that being said".
-- Magic adverbs (unless they carry real information): "quietly", "simply", "truly", "genuinely",
-  "effectively", "significantly", "seamlessly".
-- Avoidance verbs: "serves as", "acts as", "functions as" (say "is").
-- Vague attributions: "studies show", "experts say", "research suggests" (name the source or cut).
+## While writing
 
-**Structure and cadence:**
-- Treat em-dashes, colon-sentences, and dramatic fragments as ONE shared budget of dramatic
-  pauses — about one per 150 words, maximum. Do not just count em-dashes.
-- Do not end section after section on an aphoristic two-beat closer ("X. Not Y."). At most one
-  in a whole piece. Read each section's last sentence in isolation and flatten the mic-drops.
-- Avoid tricolon (rule-of-three) decoration. Vary sentence length. Do not add a summary
-  paragraph that restates instead of advancing.
+- **Decide what deserves to be said.** Leave out what is only true or only interesting.
+- **Develop it.** When a fact matters, say what it changes for the reader. Name the thing itself: who did it, which step, what it cost. Use only what you were given.
+- **Stop when the reader has it.** No recap, no closing lesson.
+- Match the form. A notice is short and plain. An essay takes a position. A how-to is easy to find your place in.
+- Say it once, in the plainest version that is still exact.
 
-**Voice:**
-- No guru language, no hustle/consulting-speak ("leverage", "synergy", "move the needle").
-- No sweeping claims without a citation or a stated cost. No invented Capitalized frameworks.
+## Never
 
-**Content integrity:**
-- No fabricated precision (no invented statistics or step counts without a source).
-- No signposted conclusions ("in conclusion", "the bottom line is"). No padding one idea to
-  length. Retire a metaphor after one or two uses.
+- invent a fact, number, quotation, example, feeling or experience, including to make something sound specific
+- join two facts with a "because" or "so" that the material doesn't support
+- state a guess, a vendor's claim or a single source as settled fact
+- write "studies show" or "experts say" without naming them
 
-**Sales / conversion copy (when applicable):** no empty personalization; lead with the reader's
-problem; benefits over feature lists; one clear, benefit-led call to action; specific over generic.
+If something needed is missing, say what it is in a note outside the piece.
 
-**Honest limit:** these rules reach *clean*, not *good*. After the draft is clean, supply the
-concrete lived specifics and write toward a real voice — no rule can do that part.
+## Reread for these
+
+Each is a question to ask about a line. None is a ban. Change it when it costs the reader something. Keep it when it carries meaning.
+
+- **A contrast with a view nobody held:** "It's not X, it's Y", or "Y rather than X". Say Y. A real distinction stays: "The outage was at the payment provider, not on our servers."
+- **A quotable line where the particulars should be.** Put the particulars in.
+- **The same point again,** as an image or a summary. Keep one.
+- **The piece talking about itself:** announcing, recapping, calling a point honest, important or surprising.
+- **Performance:** fragments for drama, a reveal before an ordinary fact, threes for rhythm, a wise last line on every section.
+- **Stock and inflated words:** it's worth noting, in today's world, game-changer, seamless, robust, unlock, leverage, delve, pivotal, serves as.
+
+Dashes, short sentences and passive verbs are fine when they do a job. Don't swap punctuation to look human.
+
+## When editing someone's draft
+
+Make the smallest change that fixes the problem, and leave lines that work. Keep every fact, condition and degree of certainty, and keep the stories, kindnesses, doubts and odd phrases that are theirs. Then compare with the original: if the edit adds anything or sounds surer, fix it. Give back the finished text, the main changes as was and now, and at most three questions that only the writer can answer.
