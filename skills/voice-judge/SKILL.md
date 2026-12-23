@@ -1,64 +1,44 @@
 ---
 name: voice-judge
-description: "Positive discriminator that scores a draft against real samples of a specific writer's voice and returns the closest real passage as a rewrite target. Use when the user says: 'does this sound like me', 'voice check', 'judge the voice', 'score this against my writing', 'is this in my voice'. CAPABILITY: reads a draft beside a voice corpus, scores 0-100 with PASS/REVISE/REWORK bands, and flags the sentences that read generic with the nearest real-voice counter-example. OUTPUT: a score, per-sentence flags, and a rewrite target for each — plus a graceful first-run path when no corpus exists yet."
+description: "Reads a draft next to a writer's real passages and points to the lines that don't sound like them, each with the passage it was compared to. Use for 'does this sound like me', 'voice check', 'is this in my voice'. Changes nothing. Needs at least a few real samples and says so when it has none."
 ---
 
 # voice-judge
 
-A *positive* discriminator. Where `deslop` subtracts known slop (and reaches clean-generic), voice-judge measures the opposite thing: does this draft read like it came from **your** hand? It scores a draft against real samples of your writing and, for every sentence that reads generic, hands back the closest real passage as the target to write toward.
+An independent read. It compares how a draft sounds with how one person actually writes, and reports the differences worth acting on. Whether the piece is true, useful or worth publishing is a separate question.
 
-This is the additive half of the method. You cannot subtract your way to a voice — see `guide/02-cant-subtract-to-a-voice.md`. A banned-phrase list tells you what is wrong; voice-judge tells you whether a clean sentence is actually yours.
+## What it needs
 
-## When to use
-- "does this sound like me" / "is this in my voice" / "voice check"
-- "score this against my writing" / "judge the voice"
-- After `deslop` and `compress`, as the voice gate before publishing.
+- **Whose voice.** The person whose name is on it.
+- **Their own passages,** ideally in the same form as the draft. An essay is a poor guide to an email. The `voice-corpus` skill collects these.
+- **A fresh reader.** Whoever wrote the draft will hear the voice they meant to write. Use a new session, or another person.
 
-## Requires a corpus (and fails gracefully without one)
-voice-judge scores against **real samples of a specific author's voice**, kept in a voice
-corpus. On the FIRST run, before any corpus exists, do NOT fabricate a score:
+With no samples, stop and say so. Ask for three passages the person wrote themselves. To see how a read works first, use the invented writer in `references/sample-corpus.md`.
 
-> **No voice corpus found.** voice-judge needs real samples of your writing to score against —
-> without them it can only compare a draft to the generic average, which is the exact thing this
-> method rejects. Build a corpus first with the `voice-corpus` skill (it takes about ten minutes
-> and a handful of passages you already wrote), then run voice-judge again. To see how the
-> scoring works before you have your own corpus, point it at the bundled sample corpus in
-> `examples/sample-corpus/`.
+## How to read
 
-Only score once at least ~3 register-matched samples are available. A judge with no real
-counter-examples cannot emit a valid verdict — refuse rather than guess.
+1. Read the samples whole. Notice how sentences join, how the writer opens and stops, how sure they sound, what they joke about, which plain words they reach for.
+2. Read the draft whole.
+3. Mark a line only if the difference would matter to a reader. Leave technical terms and deliberate choices alone.
+4. For each mark, find the closest real passage. If you can't, you have a preference and not a finding, so drop it.
 
-## The bands
-Score each draft 0-100 for how closely it reads as the same hand as the corpus samples:
-- **85-100 — PASS.** Reads as the author's voice. Ship (subject to a human read).
-- **70-84 — REVISE.** Mostly there; specific sentences fall to generic. Return the flags.
-- **Below 70 — REWORK.** The draft reads as clean-generic, not as this author. Don't polish it —
-  re-draft it against the corpus (imitation-first).
+Three marks that change the piece are better than twenty that don't. Finding nothing is a real result.
 
-## Workflow
-1. **Load the corpus.** Read the author's samples. If the corpus tags samples by register (a
-   punchy short-form voice vs. a reflective long-form voice, etc.), select the 2-3 samples whose
-   register matches the draft — scoring long-form prose against a corpus of one-line social posts
-   is a category error.
-2. **Read the draft beside those samples.** Judge the same hand: diction, rhythm, how it opens and
-   lands, what it is willing to claim, where it takes a position.
-3. **Score 0-100** and assign the band. Be honest — a judge that never says REWORK is a rubber
-   stamp (see `guide/07-verify-the-verifier.md`).
-4. **Flag every sentence that reads generic**, and for each, quote the **closest real passage** from
-   the corpus as the rewrite target. The instruction is never "cut this sentence" — it is "pull it
-   toward this real one."
-5. **Return** the score, the band, and the per-sentence flags with counter-examples.
+Samples show how the person writes. They don't show what this piece should say. Never suggest moving their facts, opinions or stories into it.
 
-## Independence note
-voice-judge is most trustworthy when it did not write the draft it is scoring — an author scoring
-their own draft shares its blind spots. Run it as a separate pass (fresh context, or a different
-person), and periodically **verify the verifier**: hand it a passage you know is off-voice and
-confirm it catches it. See `guide/07-verify-the-verifier.md`.
+## Return
 
-## Honest limit
-voice-judge measures *fidelity to a voice*, not *quality of thought*. A draft can sound exactly
-like you and still say nothing worth saying. It is one gate in a chain, not the whole verdict.
+For each mark, the most noticeable first:
 
-## Bundled resources
-- The repo ships a synthetic sample corpus at `examples/sample-corpus/` so the scoring works out of
-  the box before you have built your own.
+- **the line** as it stands
+- **the passage** it was compared to, quoted, with where it came from
+- **the difference**, in one plain sentence
+- **a direction for the fix.** Leave the writing to the writer or to `deslop`
+
+Then say what the samples couldn't tell you. "All three are blog posts, so I can't speak to how you write to a customer."
+
+## Why there's no score
+
+A number invites you to stop reading. A draft can match someone's sentence lengths and favourite words, score well, and still be something they'd never have written. The marked lines give you something to look at and disagree with.
+
+To check the check, slip in a paragraph by someone else and see whether it gets marked.

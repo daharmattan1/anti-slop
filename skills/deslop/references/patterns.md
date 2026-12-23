@@ -1,55 +1,49 @@
-# deslop patterns — an editable field list
+# Patterns worth a second look
 
-This is a working list, not a lexicon. The tells that mark machine-made writing drift over
-time and vary by domain. Treat every entry as a starting point and add your own. The
-reasoning behind each category is in the repo's `guide/01-slop-taxonomy.md`.
+These are places to look, in the order they tend to matter. None is wrong everywhere, and the list will date: models change their habits faster than anyone updates a list. Add what you see and delete what has stopped showing up.
 
-## How to use this file
-- These are patterns to **flag**, not a find-and-replace script. Context decides. "Powerful"
-  is slop as filler ("a powerful platform") and fine as literal description ("a powerful
-  magnet").
-- When you add a tell, add it to the right category so the reasoning stays legible.
+For each match, ask: **what would the reader lose if this were said plainly, or not at all?** If the answer is "nothing", change it. If it's "the meaning", leave it.
 
-## Banned phrases (expand freely)
+## Between sentences
 
-**Filler openers:** it's worth noting that · it's important to note · in today's (landscape|world|era) · as we all know · in essence · at its core · when it comes to · needless to say · that said · first and foremost.
+| Pattern | Example | Usually | Leave it when |
+|---|---|---|---|
+| Contrast with a view nobody held | "This isn't a tool. It's a teammate." "Judgment rather than output." | Say the second half | The reader might have thought the first half, or the story has just shown both halves |
+| Unearned cause | "Signups fell in May, because trust had eroded." | Give both facts separately | The source shows the link |
+| Summary in place of particulars | "The real work was in the details." | Name the details | The details come next |
+| Said, then said as an image | "Costs tripled. The meter never stops running." | Keep the first | The image explains how it works |
+| Threes for rhythm | "Faster, clearer, better." | Keep the ones that are true and different | There really are three |
+| Stitched-together evidence | "The second report is just as telling." | Make a list | One develops the other |
 
-**Abstract framing:** the realm of · the world of · navigate the (complexities|landscape) of · a testament to · plays a (pivotal|crucial|key|vital) role · underscores · highlights the importance of · speaks to · lies at the heart of.
+## About the piece itself
 
-**Generic enthusiasm:** game-changer · revolutionary · groundbreaking · cutting-edge · state-of-the-art · unlock · supercharge · elevate · seamless · robust · powerful · innovative · transformative · next-level · best-in-class.
+| Pattern | Example | Usually |
+|---|---|---|
+| Announcing | "Let's look at why." "In this post we'll cover" | Cut |
+| Recapping | "So that's the picture." "In short" | Cut, unless the document is long enough that people enter in the middle |
+| Performed honesty | "I'll be honest." "Worth saying out loud" | Cut and just say it. Keep it when a real doubt follows and the writer is slowing down for it |
+| Praising the point | "This is the part that matters." | Cut |
+| Reveal | "Here's the thing." "What most people miss" | Start at the point |
+| Closing lesson | A last line that sounds wise about everything | End on the last useful thing |
 
-**Formal transitions:** furthermore · moreover · additionally · in addition · that being said · it is important to recognize · it should be noted · as such · thus · hence (as decoration).
+## Rhythm
 
-**Magic adverbs (cut unless load-bearing):** quietly · simply · truly · genuinely · effectively · significantly · seamlessly · effortlessly · fundamentally · essentially · arguably · notably.
+Fragments stacked for drama. A one-line paragraph after every long one. A question answered in the next sentence. Every section landing on a quotable line. The same sentence length all the way down. Any of these once is a choice. As a habit, the reader hears the habit.
 
-**Avoidance verbs:** serves as · acts as · functions as · stands as · represents · constitutes (when it just means "is").
+Dashes were the famous tell for a while. They are ordinary punctuation, and replacing them with colons changes nothing the reader hears.
 
-**Vague attributions:** studies show · research suggests · experts say · it is widely believed · many argue · some would say · data indicates (with no data).
+## Words
 
-## Structure & cadence
+- **Filler openings:** it's worth noting, it's important to remember, in today's world, when it comes to, at its core, at the end of the day.
+- **Inflation:** game-changer, revolutionary, cutting-edge, seamless, robust, powerful, unlock, supercharge, elevate, transform, reshape, delve, landscape, realm, testament, pivotal, crucial.
+- **Dodges for "is":** serves as, acts as, stands as, represents.
+- **Nobody in particular:** studies show, experts say, many believe. Name the source or drop the claim.
+- **Office talk:** leverage, synergy, move the needle, double down, north star, circle back.
+- **Emphasis with nothing in it:** truly, genuinely, simply, quietly, deeply, fundamentally.
+- **Capitalised ideas:** an ordinary observation given a Brand Name.
 
-- **Shared dramatic-pause budget:** em-dash pauses + colon-sentences + dramatic fragments = one pool. ~1 per 150 words is a rough ceiling. Count all three together.
-- **Aphoristic/staccato closer:** "X. Not Y." / "And that changes everything." / "A person does." — ≤1 earned per piece. Read each section's final sentence alone.
-- **False drama:** "But here's the catch." · "Here's where it gets interesting." · "Plot twist:".
-- **Artificial revelation:** "The truth is" · "What most people miss is" · "Here's what nobody tells you".
-- **Tricolon abuse:** more than one or two rule-of-three rhythms per piece.
-- **"Not X. Not Y. Just Z." escalation** used for drama.
-- **Monotonous sentence length:** vary short and long deliberately.
-- **Summary paragraph** that restates instead of advancing.
+Technical terms, quotations and legal wording are not on this list. Leave them.
 
-## Voice violations
+## Facts
 
-- **Guru:** the secret to · here's the thing · let that sink in · master the art of · the one thing · level up.
-- **Hustle / consulting-speak:** leverage · synergy · circle back · move the needle · double down · low-hanging fruit · at the end of the day · boil the ocean · north star (as filler).
-- **Passive authority:** sweeping unfalsifiable claims with no citation and no cost stated.
-- **False vulnerability:** "I'll be honest" / "I won't lie" as a rhetorical move rather than an actual admission.
-- **Invented concept labels:** Capitalizing An Ordinary Idea into a framework it hasn't earned.
-
-## Content sins
-
-- **Fabricated precision:** suspiciously specific stats/step-counts with no source.
-- **Stat recycling:** the same figure repeated across a piece as if it were several proofs.
-- **Signposted conclusions:** in conclusion · to sum up · the bottom line is · all in all.
-- **One-point dilution:** one idea padded to fill a length target.
-- **Same metaphor 4+ times:** retire it after the first use or two.
-- **Listicle in a trench coat:** an "essay" that is really a numbered list with prose seams.
+An oddly exact number with no source. The same figure used three times as if it were three proofs. A cost, a doubt or a condition missing from a claim that sounds too clean. Don't repair these by softening the sentence. Find the source, mark the gap or take the claim out.

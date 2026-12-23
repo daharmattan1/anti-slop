@@ -8,6 +8,9 @@ Where a principle traces to a named copywriter, it is attributed and paraphrased
 per-practitioner treatment lives in the companion doc, `masters-as-lenses.md`. Sentence-level cadence
 lives in `sentence-rhythm.md`.
 
+The examples are invented, numbers included. When a fix calls for a number, a result or a customer, it
+means one you have. If you don't have it, leave the claim out.
+
 ---
 
 ## The one question underneath everything
@@ -61,10 +64,11 @@ it beats it precisely because a reader could catch you lying.
 Numbers create mental anchors. Details create pictures. Adjectives create nothing. The reader has seen
 "significant" a thousand times, and it has stopped meaning anything.
 
-### 4. Cut until every word earns its place
+### 4. Cut what the reader wouldn't miss
 
-Most first drafts carry twenty to thirty percent padding. The reliable move is to write the draft, then
-cut a fifth of the words without losing a single fact. Filler phrases to hunt and delete:
+Most first drafts carry padding. Write the draft, then take out what the reader could do without, and keep
+every fact, condition and source. There's no percentage to hit. Some drafts lose a third and some lose a
+sentence. Filler phrases to look for:
 
 - "It's worth noting that..."
 - "This represents..."
@@ -130,7 +134,8 @@ three at once, and most readers won't. Split it. Let each idea land before the n
 
 This is partly a rhythm decision (the full treatment is in `sentence-rhythm.md`), but it's also a
 comprehension decision. Short, single-idea sentences are the load-bearing beams of clear copy. Longer
-sentences build momentum; they aren't for cramming.
+sentences build momentum; they aren't for cramming. Two ideas that depend on each other can share a
+sentence, and are easier to follow when they do.
 
 ---
 
@@ -152,11 +157,11 @@ strength:
 
 The failure mode to avoid is proof by adverb. "Significantly," "dramatically," "substantially" are claims
 wearing the costume of evidence. They prove nothing. If you can't replace the adverb with a number or an
-example, you don't yet have the proof. You have a hope.
+example, you don't yet have the proof, and the claim should wait until you do.
 
 Honesty is a proof multiplier. Acknowledging a limitation ("this doesn't help teams under a certain size,
 because there isn't enough volume to justify the setup") makes every other claim more credible, because it
-shows you're describing reality rather than selling a fantasy.
+shows you're describing reality rather than selling a fantasy. It has to be a limitation you know about.
 
 ---
 
@@ -176,7 +181,7 @@ card required": each one shrinks the leap. The direct-marketing writer Dan Kenne
 
 **One CTA, said like a human.** Competing calls to action split the reader's attention and lower the odds
 they take any of them. Pick the single most important next step. And phrase it conversationally. "Let's
-talk" outperforms "Schedule a consultation" because it sounds like a person, not a form.
+talk" is easier to say yes to than "Schedule a consultation" because it sounds like a person, not a form.
 
 **Match the message across the journey.** The words in the ad should match the words on the landing page
 should match the words in the follow-up. This is the "message match" principle from conversion copywriter
@@ -197,7 +202,7 @@ one that fits the job.
 | **BAB** | Before, After, Bridge | Transformation and case-study narratives |
 | **FAB** | Feature, Advantage, Benefit | Product descriptions, spec-heavy pages |
 | **4 Ps** | Promise, Picture, Proof, Push | Landing pages, long-form sales |
-| **4 U's** | Unique, Ultra-specific, Urgent, Useful | Scoring headlines |
+| **4 U's** | Unique, Ultra-specific, Urgent, Useful | Checking headlines |
 
 Two carry most of the weight and are worth expanding.
 
@@ -210,9 +215,10 @@ business" agitates by lying, and the reader can tell.
 path between them. This is the natural shape of a transformation story, and it works because the reader
 recognizes themselves in the "before."
 
-For headlines specifically, score every draft on the **4 U's**: is it Unique, Ultra-specific, Urgent, and
+For headlines specifically, ask the **4 U's** of every draft: is it Unique, Ultra-specific, Urgent, and
 Useful? A headline that's specific and useful but generic and un-urgent still beats one that's merely
-clever, because the reader is scanning for relevance, not admiring your wordplay.
+clever, because the reader is scanning for relevance, not admiring your wordplay. Urgency counts only when
+the deadline is real.
 
 ---
 
@@ -241,11 +247,11 @@ Hopkins-grade proof. Don't marry one lens.
 
 You can judge copy without a rubric if you check the load-bearing dimensions honestly:
 
-- **Headline.** Does it stop the right reader and promise something specific? A generic headline caps
+- **Headline.** Does it stop the right reader and promise something specific? A generic headline limits
   everything below it, because most people never read past it.
 - **Specificity.** Real numbers and concrete examples, or a fog of adjectives?
-- **Reader-centricity.** Count the "you"s against the "we"s. If the copy talks more about you than about
-  the reader, it's inward-facing.
+- **Reader-centricity.** Is the copy mostly about you or mostly about the reader? If it talks more about
+  you, it's inward-facing.
 - **Clarity.** Simple words, short sentences, low jargon. Could a smart outsider follow it?
 - **Differentiation.** Does it say something a competitor couldn't paste their name into? If it's
   swappable, it isn't positioning.
@@ -261,7 +267,7 @@ strong on those three and weak on the rest usually just needs another editing pa
 These are the recurring ways copy goes dead. Each has a fix.
 
 **The generic headline.** "Enterprise Solutions for Modern Teams" says nothing and could sit atop any page
-in the category. Fix: add a specific benefit and a number.
+in the category. Fix: name the specific benefit, with a number if you have one.
 
 **No differentiation.** "AI-powered, cutting-edge, enterprise-grade" is three claims every competitor also
 makes, which means they're not claims at all. Fix: name the one specific thing you're best at and let go
@@ -271,7 +277,7 @@ of the rest.
 reader. Fix: flip each sentence to what the reader gets.
 
 **Zero specifics.** A page of "faster," "better," "more efficient" with no number anywhere. Fix: replace
-each vague claim with an exact figure or a concrete example.
+each vague claim with a figure you can source or a concrete example, and cut the claims that have neither.
 
 **Buzzword stacking.** "Leverage our synergistic platform to optimize and transform your workflow." Fix:
 plain verbs. "Use" for "leverage." "Improve" for "optimize." "Change" for "transform." The plain word is
@@ -286,17 +292,15 @@ page, cut it.
 
 ## Quick reference
 
-Run this on every piece before it ships:
+Questions to ask of a finished draft. Skip the ones that don't fit the piece.
 
-- [ ] Knowledgeable-friend voice, not salesperson
-- [ ] Addressed to one person ("you")
-- [ ] Specific numbers, not adjectives
-- [ ] Cut a fifth of the words
-- [ ] Scannable structure
-- [ ] Benefit before feature
-- [ ] Every claim has proof
-- [ ] One concrete offer, one CTA
-- [ ] Specific headline (or everything below it is wasted)
-- [ ] No performed closing line
-
-If any box is empty, revise before you publish.
+- Does it sound like a knowledgeable friend?
+- Is it written to one person?
+- Where an adjective is doing the work of a number, do you have the number?
+- What could the reader do without?
+- Can they find their place when they skim?
+- Does the benefit come before the feature?
+- Which claims have no proof yet?
+- Is there one concrete offer and one next step?
+- Would the headline stop the right reader?
+- If you take off the last line, does anything useful go?

@@ -1,55 +1,71 @@
 # anti-slop
 
-You can't subtract your way to a voice. Anti-slop gates get you to clean, and clean is a floor, not a voice. This repo gives you both halves: the subtractive tools that reach clean, and the additive method that gets you past it.
+Writing instructions for AI tools, for a draft that still reads like AI after you've told it to remove the AI words.
 
----
+You can't subtract your way to a voice. Taking phrases out leaves you with a tidier version of whatever the draft was already saying, and often it wasn't saying much. My working definition of the whole job:
 
-**Before** (nothing here trips a banned-phrase filter, and nothing here would survive a good editor)
-> AI has changed how content gets made, and the teams that adapt to it will have an advantage over the teams that don't.
+> "writing intelligence is the ability to decide what deserves to be said, develop the implications of what's there, and recognize when the reader has had enough."
 
-**After** (same claim, from someone who actually holds a position)
-> AI drafts to the average of everyone who ever wrote about your topic. You can clean that draft until it is spotless and it will still read like the average. Sounding like you is a separate job, and it's the part almost everyone skips.
+The rules and skills here ask a model to do those three things, then check its edit against your original so it hasn't added a fact or made you sound surer than you were.
 
-The "before" passes a banned-phrase scanner and a quick skim, and a reader still keeps nothing from it. That distance, between a draft that is clean and a draft worth reading, is what this repo is built to close.
+## One real edit
 
----
+An issue of my newsletter had a story about work handed over with a product spec. The AI draft had no banned phrases in it and ended the story like this:
 
-## What this is
+> "the work most in need of a human is the work that arrives looking like it doesn't."
 
-anti-slop is two things at once: a field guide and an installable toolchain for keeping AI-assisted writing from reading like a machine made it. The utility layer is drop-in `rules/` files and installable `skills/` you run against a draft. The authority layer is the `guide/`, the essays and principles that explain why the tools cut what they cut, so you can make the calls a tool can't.
+I replaced it with this:
 
-## Quickstart (about 60 seconds)
+> "What was missing was the hundred small calls about emphasis and structure and which capability claims were actually true enough to put in front of a customer. The expertise required was in the finish, and in this case the finish never happened."
 
-Two ways in. Pick one.
+The new version is longer, and it says what was missing. There are more in [real edits](examples/real-edits.md).
 
-**A. Drop in a rules file.** Copy one file from `rules/` into wherever your assistant reads its instructions:
-- Claude Code: append `rules/anti-slop.claude.md` to your `CLAUDE.md`, or a file it imports.
-- Cursor: paste `rules/anti-slop.cursorrules` into your project's `.cursorrules`.
-- Copilot: add `rules/anti-slop.copilot.md` to your instructions file.
-- Anything else: paste `rules/anti-slop.system-prompt.md` into the system prompt.
+## Use it
 
-Now ask it to write. The banned-phrase baseline applies to every draft it hands you.
+**Paste one file.** This is the quickest way in. Then ask for a draft, or give it one you have.
 
-**B. Install the skills.** Copy the folders you want from `skills/` into your agent's skills directory, then run them on a draft in order: `deslop` to strip the tells, `compress` to cut the padding, `voice-corpus` once to set up your samples, `voice-judge` to score a draft against them, and `agitate` when a clean draft still reads flat.
+| Your tool | File | Where it goes |
+|---|---|---|
+| Claude Code | [`anti-slop.claude.md`](rules/anti-slop.claude.md) | `CLAUDE.md` |
+| Tools that read `AGENTS.md` | [`anti-slop.agents.md`](rules/anti-slop.agents.md) | `AGENTS.md` |
+| Cursor | [`anti-slop.cursor.mdc`](rules/anti-slop.cursor.mdc) | copy into `.cursor/rules/` |
+| GitHub Copilot | [`anti-slop.copilot.md`](rules/anti-slop.copilot.md) | `.github/copilot-instructions.md` |
+| Anything else | [`anti-slop.system-prompt.md`](rules/anti-slop.system-prompt.md) | the system prompt or the chat |
 
-## The map
+**Or install the skills**, if your tool supports them:
 
-- **`rules/`** holds four drop-in files, one per home: `anti-slop.claude.md`, `anti-slop.cursorrules`, `anti-slop.copilot.md`, and `anti-slop.system-prompt.md`. Same standard, formatted for where it lives.
-- **`skills/`** holds five installable skills:
-  - **`deslop`** strips the lexical and cadence tells and returns a cleaned draft plus a log of every cut.
-  - **`compress`** catches document-level padding a word scan can't see and returns a reversible kill-list.
-  - **`voice-judge`** scores a draft against your real samples and hands back the closest passage to write toward.
-  - **`voice-corpus`** builds and grows the sample set the previous two run on.
-  - **`agitate`** is the additive pass for a draft that is clean and still dead; it mines you for the specific detail that revives it.
-- **`guide/`** is the authority layer. Start at `00-start-here.md` for the map and the fast method, then `01-slop-taxonomy.md` for the named tells so you can point at what's wrong instead of just feeling it. `02-cant-subtract-to-a-voice.md` through `08-enforcement-honesty.md` work the thesis out in full: why subtraction stops at clean, stance versus cadence, moving between altitudes inside one piece, the draft-check-edit-compress chain, building a corpus, verifying the verifier, and an honest account of what the tooling catches and misses. `principles/` is the working reference the essays draw on.
-- **`examples/before-after.md`** shows the taxonomy in action on invented pairs you can swap for your own.
+```bash
+npx skills add daharmattan1/anti-slop
+```
 
-## The honest limit
+You can also copy a folder from [`skills/`](skills/) to where your tool loads skills. Take the whole folder, because some skills read a second file inside it. Start with `deslop`.
 
-These tools are honest about their reach. The rules and `deslop` remove the tells a filter can see, which gets you to clean. Clean is the floor. Nothing here decides whether the draft is worth reading, whether the argument holds, or whether it sounds like you rather than everyone. That work lives in the `guide/`, and most of it is yours to do. The tooling makes the cheap part fast so you have room for the part that counts.
+| Skill | Use it when | What you get back |
+|---|---|---|
+| [`deslop`](skills/deslop/SKILL.md) | a draft reads like AI | the finished edit, the main changes as was and now, and up to three questions only you can answer |
+| [`agitate`](skills/agitate/SKILL.md) | a draft is tidy and has no point, or you only have notes | an idea to build it on and an order. Given a draft, the rebuilt piece |
+| [`compress`](skills/compress/SKILL.md) | it's too long | a shorter version and numbered cuts, so you can put any of them back |
+| [`voice-corpus`](skills/voice-corpus/SKILL.md) | you want drafts steered by your own writing | one file of your passages, and your edits filed by the fault each one fixed |
+| [`voice-judge`](skills/voice-judge/SKILL.md) | you want to know if a draft sounds like you | the lines that don't, each beside a passage of yours. No score |
 
-## License
+## What it can't do
 
-Code, meaning the `rules/` files and the `skills/`, is MIT. Content, meaning the `guide/` and `examples/`, is CC BY 4.0.
+- Tell you whether the piece was worth writing.
+- Supply an experience, a number or an opinion you didn't give it. It should ask, or leave the claim out.
+- Judge your voice without samples you wrote yourself.
+- Get you past an AI detector. It doesn't try.
+- Follow its own instructions every time. Read the edit next to your original before you publish it.
 
-Built by Victor Sowers, who writes about the craft at [STEEPWORKS](https://steepworks.io). Released under the licenses in LICENSE (code, MIT) and LICENSE-CONTENT (content, CC BY 4.0).
+## If you used the first version
+
+It banned phrases, counted dramatic pauses and scored voice out of 100. This one treats a pattern as a question about a line, and leaves the line alone when it's doing a job. Replace your old rules file.
+
+## Read more
+
+[Start here](guide/00-start-here.md) has the method on one page and a map of the guide. [Before and after](examples/before-after.md) has invented pairs, including one where the right edit is to change nothing.
+
+## Licence
+
+Code, meaning `rules/` and `skills/`, is MIT ([LICENSE](LICENSE)). Content, meaning `guide/` and `examples/`, is CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)).
+
+Built by Victor Sowers, who writes about the craft at [SteepWorks](https://steepworks.io).

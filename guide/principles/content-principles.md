@@ -1,231 +1,110 @@
-# Content Principles
+# Content principles
 
-A working reference for writing that reads as human. Each principle is a rule, a reason, and a concrete
-before-and-after. They are not laws. They pull against each other on purpose (see `productive-tensions.md`),
-and the craft is knowing which one wins in the moment. Read them once end to end, then keep them nearby
-as a checklist.
+Twelve things to think about while writing or editing. Each one says when to skip it, because every piece of writing advice does damage somewhere. Where two of them pull against each other, see [productive tensions](productive-tensions.md).
 
----
+Examples are invented unless they're marked as real.
 
-## Voice and address
+## Before the sentences
 
-### 1. Write to one reader, not a crowd
-Address the individual with the problem, not the abstract group. "If you've ever shipped a draft you
-knew was thin, you know the feeling" lands. "Teams face growing content challenges" does not. The reader
-cares more when they see themselves in the sentence.
+### 1. Know the reader and the point
 
-### 2. Comfortable authority, not selling
-You can mention what you know and speak in the first person, as long as it adds context instead of a
-pitch. The test: remove the self-reference. If the sentence still gives the reader something, keep it. If
-it only exists to promote you, cut it or reframe it. When you do have something to sell, name it plainly
-and mark it as a plug. Hidden positioning erodes trust faster than an honest one.
+Write down who will read it, what they need from it, and what it says. A subject isn't a point yet.
 
-### 3. Cut the jargon, keep the human
-Use plain language even for technical subjects. Corporate abstractions ("leverage," "paradigm,"
-"synergy") add nothing a concrete verb wouldn't. Conversational asides and a little personality are
-allowed and welcome. The reader is a person; write like one is talking to them.
+- **Applies to** anything a person will act on or could argue with.
+- **Skip it** when you're writing to find out what you think. Write first, then find the point and start again from it.
+- **Example:** "Onboarding" is a subject. "New hires wait nine days for a laptop we could order the day they sign" is a point.
 
-### 4. Earn authority through real experience
-Strategic takes carry weight when they're grounded in something you actually did or saw. "After a few
-years of watching this fail the same way" beats a confident assertion from nowhere. Deploy it when you
-move from reporting facts to offering a judgment.
+### 2. Choose by what the reader can use
 
-### 5. Observe, don't prescribe
-Present the facts and the pattern; let the reader reach the conclusion. "The gap between launch and
-copycat keeps shrinking" respects them. "You must act now or fall behind" talks down to them. Prescription
-belongs in a sales page, not in writing meant to inform. Shift "you must" to "the data shows," and "is
-now" to "is becoming."
+True and interesting aren't enough. Ask what this reader would do differently, or understand better, for having read it.
 
----
+- **Applies to** most drafts, and especially to ones built from a pile of research.
+- **Skip it** in reference material, where completeness is the job and people look up the one line they need.
+- **Example:** "The export button has moved to the File menu. We also rewrote the menu code." A user needs the first sentence. The second belongs in the notes for contributors.
 
-## Concision and trust
+### 3. Say what a fact changes
 
-### 6. Every word earns its place
-Tighten hard. State the fact, give the take, stop. If the reader already understands the implication,
-don't spell it out. Watch for the phrases that announce padding: "The implications extend beyond," "This
-represents," "It's worth noting that." When you catch one, the fix is almost always to delete the whole
-clause.
+Drafts often state a fact and move on. Take it one step further, to what it means for the person reading, and stop where your knowledge stops.
 
-### 7. Trust the reader to subtract
-When the facts make the point, adding "and this is significant" weakens it. "Announced in March. Copied
-by April." needs no commentary; the two dates are the argument. Stating "this is fast" after showing the
-timeline is like explaining a joke.
+- **Applies when** the reader would have to work out the consequence and might not.
+- **Skip it** when they'll see it for themselves, or when the next step would be a guess.
+- **Example:** "The form asks for your tax number and times out after ten minutes" becomes "The form times out after ten minutes, so have your tax number in front of you before you start."
 
-### 8. Cause and effect, not abstract framing
-Explain relationships with a plain chain, not a mystified noun. "There's more work, the tool does it
-faster, so the bottleneck moved" beats "this exposes the fundamental tension of modern work." Words like
-paradox, collision, and tension are usually a signal that you skipped the actual mechanism.
+### 4. Put the particulars in
 
-### 9. Concrete specifics over vague strategy
-When you name what matters, name the actual criteria. "What you weigh when you pick a tool: setup time,
-who else is already on it, whether you can leave" beats "various workflows and requirements." Specifics
-prove you know the terrain.
+Name the thing itself: the criteria, the step, the person who did it. A general phrase often stands where somebody meant to come back and be specific.
 
-### 10. Active voice
-Passive constructions add words and drain force. "Attackers weaponize the flaw" beats "the flaw is being
-weaponized." "AI speeds up production" beats "production is being accelerated by AI." Aim for sentences
-of ten to fifteen words, vary the length for rhythm, and cut the reflexive fillers: just, still, very,
-even, really.
+- **Applies when** you have the particulars.
+- **Skip it** when you don't. Ask for them or drop the claim. A made-up detail is worse than a vague one, because people believe it.
+- **Example:** "What you weigh when you pick a tool: setup time, who else is already on it, whether you can leave" beats "various workflows and requirements."
 
----
+## What you can stand behind
 
-## Evidence and honesty
+### 5. Join facts only where you know the join
 
-### 11. Extract the value before the click
-When you cite a source, pull the specific number, quote, or example into your own text. Don't make the
-reader click to learn anything. "The survey of 300 leaders found 85% raised budgets, yet 56% still call
-them too small" gives value on the page. "Research reveals budget challenges (link)" makes them work for
-nothing. If deleting the link would leave an empty sentence, you didn't extract enough.
+"Because", "so" and "which means" are claims. A paragraph reads better when everything in it is connected, which makes a false join easy to write and hard to spot.
 
-### 12. Follow praise with the real tradeoff
-Never let a positive claim stand alone. Say what's genuinely good, then name the honest cost, in the same
-breath. "The new approach is faster to set up. It also locks you into one vendor's format." The tradeoff
-has to land immediately, not three paragraphs later.
+- **Applies to** any two facts that happen to sit next to each other.
+- **Skip it** when the source shows the cause. Then say "because", or you've hidden the finding.
+- **Example:** "We raised the price in April. Signups fell in May" is what you know. "Signups fell in May because we raised the price" is a different claim and needs its own evidence.
 
-### 13. Qualify honestly
-When you credit a strength or a trend, use language that shows judgment rather than cheerleading: some,
-may, suggests, early indications, in limited cases. Attribute to the specific thing you saw, not the whole
-category.
+### 6. Show the source and how sure you are
 
-### 14. Keep sources clean
-When you cover someone else's research, cite only their data. Don't fold in your own numbers to "validate"
-it — that quietly launders your claim into their credibility. If your figures show up inside a section
-about an outside report, you've mixed sources. Link to the primary source; be useful, not a gate.
+Put the useful part of a source on the page, so nobody has to click to learn anything. Say whose number it is. Keep your own figures apart from theirs.
 
-### 15. Blunt judgment over academic caveats
-Flag a source's limits the way a practitioner would, not with a methodology footnote. "Does this report
-help them sell more of their own services? Sure. Doesn't make it wrong." tells the reader what you
-actually think. "(Self-reported data, N=230, treat as indicative)" protects you and informs no one.
+- **Applies to** statistics, quotations, comparisons, and anything a vendor says about itself.
+- **Skip it** when the fact is settled, or minor enough that a link will do. A hedge on something you know makes the real hedges harder to spot. A hedge on something you can't support doesn't rescue it.
+- **Example:** "The survey of 300 leaders found 85% raised budgets, yet 56% still call them too small" gives the reader something. "Research reveals budget challenges (link)" makes them go and get it.
+- **Real example:** an AI draft of my newsletter said "Vercel runs 96% of marketing and 93% of support on AI agents." I changed "runs" to "claims to run".
 
-### 16. Challenge what your reader assumes
-If your audience leans one way, open with the evidence that cuts against it. A room full of optimists
-should meet the strongest case for caution first. Readers trust a source that challenges them more than
-one that flatters their priors.
+### 7. Give the downside that would change the decision, and say if you're selling
 
----
+If you know a cost the reader would want before choosing, put it near the benefit. If you gain from what they choose, tell them.
 
-## Structure and flow
+- **Applies to** recommendations, comparisons and anything about your own product.
+- **Skip it** when there's no cost you know of. Don't go looking for one to seem balanced. A sales page that is plainly a sales page needs no apology for selling.
+- **Example:** "The new approach is faster to set up. It also locks you into one vendor's format."
 
-### 17. Build for the scanner
-Most readers skim before they read. Use short paragraphs, bullets for parallel items, and visual breaks.
-Frame with prose, list the examples, synthesize with prose. The rhythm of setup, list, payoff carries a
-busy reader through.
+## Order and shape
 
-### 18. One idea per sentence, short paragraphs
-Optimize for a phone screen. Keep paragraphs to three or four sentences. Give each sentence one clear
-idea and a clean period, not a trailing clause that re-explains it. If a paragraph looks like a wall on a
-narrow screen, break it.
+### 8. Open and order by what the reader needs next
 
-### 19. Turn colon-lists into real lists
-A colon followed by three or more parallel items should become bullets, not inline sentences packed
-behind one another. "Consider setup, adoption, and exit" is fine as prose; three full parallel clauses
-after a colon are a wall. If the items share grammar and rank, make them a list.
+Start where this reader can get in. That might be an event, a decision, a question or an explanation. After that, each part should give them what the next one depends on.
 
-### 20. Concrete impact before the analysis
-On anything news-driven, lead with what happened and who it hit, then move to what it means. "The update
-shipped Tuesday. Two large sites went dark. That's what everyone saw. Underneath it is a quieter pattern"
-earns the analysis. Opening on "there's an interesting paradox here" makes the reader wait for the point.
+- **Applies to** arguments, stories and explanations.
+- **Skip it** in a digest or a list of independent items. They don't need a thread, and inventing one breaks principle 5.
+- **Example:** "The update shipped Tuesday. Two large sites went dark" is a good way into a piece about what went wrong, for someone who missed it. For the engineers who were up all night, open with the cause.
 
-### 21. Frame the stakes before the news
-Establish why something matters before you report what occurred. An event is evidence for a frame, not
-the frame itself. "If this technology is going to hold, two things have to be true" gives the reader a
-lens; "Company X launched Y this week" makes them supply their own.
+### 9. Let the material pick the format
 
-### 22. Thread the facts, don't list them
-Connect fact to fact so one leads to the next. "We generate fixes people actually trust, which lets teams
-clear backlogs they couldn't touch before" reads as thinking. "We generate fixes. People trust them. Teams
-clear backlogs." reads as a list. Transitions between sections should bridge the ideas, not just pivot.
+Separate items of the same kind make a list. Reasoning needs sentences, because a list drops the words that say how one thing leads to another.
 
-### 23. One spine across the whole piece
-If a piece has several sections, the opening should name the frame that connects them, so the reader feels
-one argument building rather than parallel essays stapled together. A single spine reads like one mind
-working through a problem. Disconnected sections read like a committee, which is exactly what a machine
-tends to produce.
+- **Applies to** headings, tables, bullets, callouts and paragraph length.
+- **Skip it** when the place it will be published sets the format, or a reader's access needs do.
+- **Example:** "Consider setup, adoption and exit" is fine as a sentence. Three full clauses with conditions attached are easier to read as bullets.
 
-### 24. Make the takeaway promote, not summarize
-A closing section should lift the sharpest insight out of the body, not restate the body in new words.
-Read the paragraph right before your "bottom line." If the bottom line says the same thing again, either
-delete it or promote the real insight to take its place. The worst version is an unlabeled recap
-disguised as a transition; replace it with the pointer it was trying to be.
+## Sound
 
-### 25. Close on curiosity, not a to-do list
-End a deep piece with an open question or an honest uncertainty, not a homework assignment. "It'll be
-worth watching how this shakes out" respects the reader. "Audit your strategy this quarter" is a vendor's
-call to action wearing an essay's clothes.
+### 10. Use a device when it explains something
 
-### 26. Open with a calm observation, not a drumroll
-Start like a person noticing something, not a trailer building suspense. "Pricing is quietly
-re-sorting itself" beats "Something is stirring in the world of pricing." The theatrical question and the
-ominous "something is happening" are both tells.
+A contrast, a comparison or a joke is worth having when the reader understands more with it than without it. No device is banned here.
 
-### 27. Hold the tension, skip the tidy synthesis
-Some things don't resolve. Let competing truths stand. "Both are partly right" or "the consensus is X,
-but it's not that simple" trusts the reader to sit with it. A neat bow that resolves the ambiguity for
-them is usually a lie you told to feel finished.
+- **Applies to** contrasts, metaphors, threes, fragments and questions you answer yourself.
+- **Skip it** inside a quotation, or in wording that has to stay exact.
+- **Example:** "The outage was at the payment provider, not on our servers" stays, since people might assume the servers. "This isn't a tool. It's a teammate" goes, since nobody had asked.
 
----
+### 11. Keep what belongs to the writer
 
-## Freshness and repetition
+A true story, an odd phrase, a run-on or a flat ending might be the only thing in the draft that came from a person. Leave it in unless it stops the reader understanding. Don't add any that wasn't there.
 
-### 28. Use a metaphor once, then retire it
-A vivid image is memorable because it's scarce. The first use lands; the fourth turns it into a slogan.
-After the first time, either switch images or just say the thing plainly. Search your draft for your
-favorite phrase — if it appears more than twice, vary it.
+- **Applies to** essays, posts, letters and anything with a name on it.
+- **Skip it** in notices, policies and shared documentation, where one person's manner can get in the way.
+- **Example:** "Honestly the old one was uglier but I knew where everything was" doesn't need to become "The previous interface was less polished but more familiar."
 
-### 29. Don't recycle the same statistic
-A powerful number belongs in one place, cited, with its source. When the same idea comes back, describe
-it qualitatively instead of repeating the figure. Repeating a stat three times reads as obsession and
-quietly erodes its credibility.
+### 12. Say it once, then stop
 
-### 30. Catch the section that's secretly an ad
-If a whole paragraph could drop into a sales deck unchanged, it's a pitch, not writing. Signs: it
-describes what your thing does instead of what the problem is, it uses your exact category language, it
-ends on an implied "so you need this." Analyze why the problem exists without steering toward your fix.
-Honest problem analysis builds trust; hidden selling spends it.
+Pick the version that does the most and cut the others. When the reader has what they came for, the piece is over.
 
----
-
-## The machine tells
-
-### 31. Avoid the obvious AI tells
-Two constructions signal machine drafting on sight. The first is the **em-dash used as a default
-connector**, dropped into a sentence and then again a clause later, until the whole paragraph reads as
-automated; hold to roughly one or two in a piece and prefer "like," "including," "from X to Y," or a plain
-parenthesis. The second is the **colon-sentence** ("The result: generic writing. The insight: purpose
-beats polish."), which is the same instinct in a different shape; just state the thing, or break it into
-two sentences. If either shows up more than a couple of times, rewrite.
-
-### 32. Hunt the tells a word-search misses
-The hardest tells aren't banned words. They live in the sentences between and after your points, and a
-draft can be clean on every flagged phrase and still read as a machine. Three to hunt by hand:
-- **Structural narration.** Prose announcing where you are in your own argument. "Having covered the
-  what, let's turn to the why." "All of which circles back to the core question." Cut it; let the next
-  point land on its own.
-- **Faux-profound landings.** A closing line whose only job is to sound deep. "That's the whole game."
-  "The value didn't disappear; it moved." Default to deleting it. End on a fact or a real question.
-- **Performed stance.** Announcing a feeling instead of having it. "The part that genuinely surprised
-  me," "a caveat worth saying out loud," "they did the work more people should." State the caveat plainly.
-  Credit a source by citing what it did, not by praising it.
-
-### 33. Humor with a point
-A joke should do work: sharpen a contrast, signal independence, make a real argument land easier. Humor
-for its own sake, or an inside joke the reader can't follow, is just noise with a punchline attached.
-
-### 34. Connect to the live conversation
-Ground the piece in what's actually being argued right now, not timeless pontification. "This is the same
-fight people are having about remote work" or "we said something similar last month" gives the writing a
-place to stand. Treating every piece as a standalone from nowhere is a machine's default, and it shows.
-
----
-
-## The one-minute checklist
-
-- Speaking to one reader, in plain language, without selling?
-- Every word earning its place, no over-explaining?
-- Specifics and real experience instead of vague strategy?
-- Sources extracted, not just linked, and kept clean?
-- Scannable, mobile-friendly, one idea per sentence?
-- Metaphors and stats used once, not recycled?
-- Em-dashes and colon-sentences under control?
-- Structural narration, faux-profound landings, and performed stance hunted by hand?
-- Ends on a real question or fact, not a homework assignment or a tidy bow?
+- **Applies to** a point repeated as an image or a summary, a number used three times, and a last paragraph that only sums up.
+- **Skip it** when repeating helps: a safety step, a long document people enter in the middle, a figure they need for a comparison. Some forms owe an ending, too. A proposal needs its recommendation and a decision memo needs its next step.
+- **Example:** "Support tickets doubled after the launch. The inbox was drowning." Keep the first sentence.

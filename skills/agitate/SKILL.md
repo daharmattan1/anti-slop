@@ -1,59 +1,57 @@
 ---
 name: agitate
-description: "Additive pass that makes a gate-clean but lifeless draft struggle with itself — colliding registers, finding where an idea should spill, and surfacing the lived specifics a subtractive pass can never add. Use when the user says: 'agitate this', 'it's too clean but dead', 'reads like a document not a person', 'make it more alive', 'it passes every check and still feels flat'. CAPABILITY: mines the draft for where it goes generic, then interviews the author for the real, specific, slightly-costly detail that belongs there. OUTPUT: a marked-up draft with agitation points and the author-supplied specifics that revive it."
+description: "Finds the organising idea in notes or a flat draft, and the few things only the writer can add. Use for 'this is clean but dead', 'what is this piece about', 'it reads like a document', 'find the angle in these notes', 'restructure this', 'interview me for this piece'. Works before drafting or on a draft. Never invents an experience."
 ---
 
 # agitate
 
-The additive counterpart to `deslop` and `compress`. Those are subtractive — they produce a *clean* draft, which can still be mechanical: a page that passes every gate and still reads as a document, not a person. Subtraction can't revive a mechanical draft. Only addition can, and the material has to come from the author, because the one thing a model cannot invent is what actually happened to you.
+Some drafts have nothing wrong with them and nothing in them. Editing the sentences won't help. Either the piece hasn't found what it is about, or it needs something only the writer has.
 
-## When to use
-- "agitate this" / "make it more alive" / "reads like a document, not a person"
-- "it's too clean but dead" / "it passes every check and still feels flat"
-- In two moments: **before** drafting long-form (let the real spine emerge, then lock it), and as a
-  **respin** when a gate-clean draft still feels dead.
+First check that it's needed. A notice, a reference page or a clear how-to may be flat because that is right for the job. "No change" is a good answer.
 
-## The core move: mine, then interview
-An additive pass cannot supply the lived specific out of thin air — if it tries, it invents, and
-invention is just higher-grade slop. So agitate works in two beats:
+## 1. Say what is there
 
-1. **Mine** the draft for where it goes generic — the places it *gestures* at something specific
-   ("teams often struggle with this") instead of naming it, the abstractions standing in for a
-   scene, the smooth transitions hiding a real tension.
-2. **Interview** the author at each of those points. Ask for the concrete thing the draft is
-   avoiding: the actual number, the specific failure, the person who said the thing, the moment it
-   went wrong, the opinion the author actually holds and has been hedging. Then let the answer
-   replace the abstraction.
+From the draft or notes, write down:
 
-The draft cannot answer these questions; only the author can. agitate's job is to ask the right
-ones at the right places.
+- what the material establishes
+- what the reader still wouldn't understand or be able to do
+- where the thinking stops, repeats, or changes subject
 
-## The three agitations
+## 2. Look for the better idea
 
-1. **Collide the registers.** A dead draft usually stays at one elevation the whole way. Find where
-   a different register belongs — a blunt short line after a long reasoned passage, a plain admission
-   inside a formal argument — and let the voices collide instead of sealing each in its own paragraph.
-2. **Find where it should spill.** Look for the idea that is being kept tidy when it wants to run
-   over its banks — the point the author clearly cares about but has boxed into one careful sentence.
-   Let it spill: give it the room and the messiness it's asking for.
-3. **Surface the scar.** The lived, specific, slightly-costly detail is what a subtractive pass can
-   never keep, because it was never in the draft for the gate to save. Interview for it and put it in.
+It is often already in the material, in passing. Look for:
 
-## Workflow
-1. **Read the draft for deadness**, not for errors — a gate already found the errors. Ask: where does
-   this stop sounding like a person who was actually there?
-2. **Mark the agitation points** — every place the draft goes generic, tidy, or single-register.
-3. **Interview the author** at each point with a specific question. Do NOT answer for them.
-4. **Fold the answers in**, colliding registers and letting the cared-about idea spill.
-5. **Return** the marked-up draft plus the questions and the author's answers, so the revival is
-   traceable and the author stays the source of every real detail.
+- **a small word doing a lot.** In "we *only* lost one of them", the writer has already decided what counts as a good result
+- **a detail that doesn't fit** the conclusion the draft reaches
+- **two things treated as one,** or one thing treated as two
+- **the sentence the writer rushed past** or apologised for
+- **a consequence nobody followed.** If this is true, what changes for the reader?
 
-## Where it sits
-- Runs AFTER the subtractive gates (`deslop`, `compress`) — you agitate what survives, not raw slop.
-- Complements `voice-judge`: the judge tells you a sentence is generic; agitate supplies the specific
-  thing that makes it yours.
+Follow the best one a step or two. Stop where the material stops supporting it. If it leads somewhere stronger than the agreed angle, show the writer and let them choose.
 
-## Honest limit
-agitate cannot invent your life. If the author has no real specific to give at an agitation point,
-the honest move is to cut the claim, not manufacture a scar. A fabricated lived detail is the worst
-slop of all, because it reads as authentic and isn't.
+A comparison is worth building on only if its parts match the parts of the thing being explained. If it only sets a mood, leave it out.
+
+## 3. Propose an order
+
+Choose the order this piece needs. An argument, a story and a guide are built differently. Say what each part does for the reader and what it rests on. Put the idea that explains the rest before the rest. Keep what already works where it is.
+
+## 4. Ask for what only the writer has
+
+If the idea stands without personal experience, don't ask for any. If there is a real gap, ask about it, **one question at a time, three at most**:
+
+- Say what the draft has now, in plain words.
+- Ask for a fact, a moment or a decision. "Who was in the room when the numbers landed and the story didn't?" gets an answer. "How did that make you feel?" usually doesn't.
+- Offer nothing for them to confirm. A made-up answer is hard to get rid of once it's on the page.
+
+If they have nothing, drop the claim or write the version that doesn't need it.
+
+Use their answer in their words, in their order. Fix spelling. Leave the rest.
+
+## 5. Return
+
+- **Before drafting:** the idea in one or two sentences, the proposed order, what each part rests on, the open questions. No draft yet.
+- **On a draft:** the rebuilt piece, what moved and why, what you kept, and anything still open.
+
+Rebuilding is the easiest way to change what a piece claims. Before returning one, read it beside the original: no new fact, number, feeling or cause, nothing surer than it was, no condition or true story lost along the way.
+
+Mark your own ideas as yours. "One way to read this is" belongs in your notes to the writer. If it goes into the piece as their opinion, you have put words in their mouth, and adding "my guess is" makes it worse.

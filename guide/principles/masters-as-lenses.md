@@ -1,6 +1,6 @@
 # The Masters as Lenses
 
-A copywriter's toolkit isn't a set of rules. It's a set of *questions*, each borrowed from someone who
+A copywriter's toolkit is mostly a set of *questions*, each borrowed from someone who
 spent a career answering it. When a draft isn't working and you can't name why, you run it past these
 lenses one at a time. Each one interrogates the copy from a different angle. The diagnosis usually reveals
 the fix.
@@ -10,7 +10,8 @@ book passage is reproduced verbatim; where a famous piece of copy is referenced,
 quoted. Notable books are listed as further reading, not excerpted.
 
 **How to use:** Don't apply all of them at once. Read the draft, find the one lens whose question the copy
-most obviously fails, and fix that first. Then re-run.
+most obviously fails, and fix that first. Then re-run. A lens can tell you that a number, a story or an
+admission would help. If you don't have a true one, leave the gap or ask whoever would know.
 
 ---
 
@@ -142,7 +143,7 @@ sentences creates a rhythm that keeps the reader moving. He demonstrated it by w
 monotonous passage and then a varied one, so the reader could *hear* the difference on the page. The full
 treatment, with a fresh demonstration, is in `sentence-rhythm.md`.
 
-**Ask:** Read it aloud. Does it flow or stumble? Are there three or more same-length sentences in a row?
+**Ask:** Read it aloud. Does it flow or stumble? Is there a run of same-length sentences that drones?
 Where does it need a punch, a pause, or a build?
 
 **Reach for Provost when:** copy feels flat and you can't say why, or any time the words will be read
